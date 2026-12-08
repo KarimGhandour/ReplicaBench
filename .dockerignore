@@ -1,0 +1,8 @@
+**
+!Dockerfile
+!src/
+!src/replicabench/
+!src/replicabench/*.py
+**/__pycache__/
+!configs/
+!configs/rb-world-001.json

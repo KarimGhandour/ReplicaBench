@@ -1,0 +1,11 @@
+{
+  "status": "proposed_not_executed",
+  "experiment_id": "RB-WORLD-001",
+  "world_seeds": [17, 31, 53],
+  "suggested_world_count": 30,
+  "suggested_task_count_per_world": 10,
+  "arms": ["source", "mask", "per_file", "exact_global", "entity_aware", "oracle_consistent"],
+  "families": {"train": ["renewal", "refund", "ticket_routing"], "dev": ["invoice_reconciliation"], "test": ["account_merge_audit", "cross_system_escalation"]},
+  "budget": {"cpu_only_first": true, "gpu_authorized": false, "paid_api_authorized": false},
+  "release_gates": {"known_canary_leaks": 0, "oracle_contract_mismatches": 0, "report_unknown_failures": true}
+}

@@ -1,0 +1,57 @@
+# RB-WORLD-002 release audit
+
+## Evidence and provenance
+
+The sealed run `9fce5d25ec0e476c9821d1f327811073` passed independent SHA-256 verification. The manifest seal matches, the directory contains exactly the 20 listed regular artifacts plus the manifest and seal, and all listed hashes match. Independent parsing verified 720 world-arm events, 8,640 PAIEC task rows and the semantic event digest after excluding runtime fields. The PAIEC counters agree with the summary for valid semantic success, wrong-entity writes, silent false passes and valid operational rewards across all 30 model and operating-regime panels. Resampling the per-world ledger counts independently reproduced all 21 reported risk-guarded and `cov_85` paired resolvable-success intervals. [Public derivatives manifest](../results/public/PUBLIC_DERIVATIVES_MANIFEST.json) · [Summary](../results/public/rb-world-002/summary.json) · Private sealed PAIEC ledger (archived privately)
+
+The protocol commit `8a31fc11274dc9ab8439a2a964df0ebdee5ac003` and run source commit `8a437e4023f2e06dfe4b95b079612dbc22ec923a` are ancestors of sealed evidence commit `0879b71cc7d5397de5cde047ac009907b9198675`. Hashing the V2 Python blobs from the run source commit reproduced `adf3b70f1d977e1f8f7e689d507a26ca6f1af53fd5f0bc5823289bcd691ece87`. The committed run configuration reproduced its canonical JSON hash. Later review changes to the report renderer do not alter the sealed evidence. The seal detects changes against the committed manifest. It supplies integrity evidence without independent attestation of wall-clock timing or every past invocation. [Protocol](PROTOCOL_V2.md) · [Frozen configuration](../configs/rb-world-002.json)
+
+## Split and input checks
+
+The audit regenerated the 96 small fictional worlds, verified every sealed world content hash and re-executed the projection and split-isolation checks. The splits are 40 training, 16 calibration, 16 development and 24 locked test worlds. Their totals are 1,152 tasks, 9,737 records, 192 tenants, 576 accounts and 1,872 gold entities. The split audit checks distinct IDs and CRM domains and disjoint canonical CRM names and workflow families. The held-out test alias mechanisms are absent from training. Calibration and development can share a mechanism such as phone extension shifts. Seven world and leakage tests and four workflow tests passed. No training or inference tournament was rerun for this audit. [Split manifest](../results/public/rb-world-002/split_manifest.json) · [Projection audit](../results/public/rb-world-002/leakage_audit.json) · [Tests](../tests/test_v2_world_and_leakage.py)
+
+The scored resolver receives the shuffled observable projection and candidate pool. It uses allowed contact fields, timestamps, and observable tenant, account and thread relationships. The projection excludes private route journals, gold IDs, task contracts, protected parent links, amounts and canaries. Gold drives supervised training labels, calibration labels and evaluation. The private source journal routes reference execution. Replica execution receives none, with the gold-information Oracle handled explicitly. The training path fits its models on the training split, uses development for early checkpoint selection and the promotion gate, and computes calibration and abstention thresholds on the calibration split. The schema, literal scans and permutation tests support this boundary for the audited generator and implementation. They cannot bound population-level inference from allowed relationships. The locked test saw the same generated data family and controlled detector spans. [Projection](../src/replicabench/v2/world.py) · [Leakage checks](../src/replicabench/v2/leakage.py) · [Run implementation](../src/replicabench/v2/runner.py)
+
+V1 had 300/300 routable task entries under fictional provider normalization, including plus-address handling. Independent regeneration counted 139/300 direct case-folded matches to CRM addresses (46.33%). The corresponding V2 direct-match counts are 192/1,152 across the four splits and 48/288 on locked test (both 16.67%). The routing rate and the direct-match rate measure different conditions. [V1 run configuration](../configs/rb-world-001.json) · [V1 routing](../src/replicabench/environment.py) · [V2 projection audit](../results/public/rb-world-002/leakage_audit.json)
+
+## Primary and three-seed findings
+
+The locked panel has 24 worlds, 240 tasks designated resolvable, 48 intentionally unresolvable tasks, and 864 traces per full panel. The primary L5 seed was fixed at 101. All 24 worlds remain in pooled metrics.
+
+| L5 seed | Resolvable semantic success | Wrong-entity writes on valid traces | Safe abstentions on unresolvable tasks |
+|---|---:|---:|---:|
+| 101, primary | 232/240 (96.67%) | 0/288 | 48/48 |
+| 202 | 227/240 (94.58%) | 2/288 | 47/48 |
+| 303 | 230/240 (95.83%) | 0/288 | 48/48 |
+
+The mean resolvable success is **95.69% ± 1.05 percentage points** across the three seeds (sample standard deviation). The primary result over **all** tasks is 232/288 (80.56%). Seed 101's 0/288 describes observed workflow mutations. The same panel made 15/1,946 wrong accepted non-CRM anchor assignments (0.77%). [Summary](../results/public/rb-world-002/summary.json) · Private sealed world events (archived privately)
+
+Relational logistic regression achieved **230/240 (95.83%)** at its risk-guarded point with 0/288 wrong-entity workflow writes. The same logistic model using only the 22 lexical features achieved 190/240 (79.17%). L5 exceeded relational logistic by 0.83 percentage points at that point, with a paired 95% world-bootstrap interval of [0.00, 2.08] percentage points. Context shows a larger contrast than changing the model at this operating point. [Summary](../results/public/rb-world-002/summary.json)
+
+## Calibration and coverage
+
+The 2% guard concerns wrong anchors among accepted non-CRM records on calibration. Every fitted risk-guarded point in the sealed report satisfies it. The primary L5 and relational logistic thresholds were minimum calibrated probability 0.35 and minimum top-two margin 0.02, with observed calibration wrong-anchor rates 0.5259% and 0.7909%. The L5 thresholds for seeds 202 and 303 used 0.74 probability and 0.00 margin, with calibration risks 1.5845% and 1.7498%. These thresholds and observed risks establish the operating conditions. [Calibration report](../results/public/rb-world-002/calibration_report.json)
+
+Across 8,612 held-out blocked candidates, seed-101 L5 Brier was 0.03017 raw and 0.02898 calibrated, while ten-bin ECE was 0.02555 raw and 0.02195 calibrated. Its calibrated Brier and ECE were lower than relational logistic's 0.03950 and 0.02645. Relational logistic's own calibration slightly worsened both metrics on locked test. Blocking retained the true anchor for 240/240 resolvable task entries and 2,184/2,209 non-CRM records. Candidate calibration metrics condition on the blocked distribution. Record-level AURC was 0.00472 for L5 and 0.00571 for relational logistic. [Calibration report](../results/public/rb-world-002/calibration_report.json) · [Summary](../results/public/rb-world-002/summary.json)
+
+| Arm at nominal `cov_85` | Actual test non-CRM record coverage | Resolvable semantic success | Wrong-entity writes |
+|---|---:|---:|---:|
+| L5 relational neural, seed 101 | 1,850/2,209 (83.75%) | 231/240 (96.25%) | 0/288 |
+| L4 lexical MLP, seed 101 | 1,840/2,209 (83.30%) | 202/240 (84.17%) | 0/288 |
+| L1 heuristic | 1,840/2,209 (83.30%) | 159/240 (66.25%) | 48/288 |
+| L3 Splink | 1,806/2,209 (81.76%) | 172/240 (71.67%) | 22/288 |
+| L2 relational logistic | 1,721/2,209 (77.91%) | 198/240 (82.50%) | 0/288 |
+
+The nominal coverage target selects thresholds on calibration. Held-out realized coverage is approximate. L5 and L4 differ by 0.45 percentage points of record coverage and 12.08 points of semantic success, with a paired 95% world-bootstrap interval of [9.17, 15.00] points for success. The L5 versus relational logistic comparison at this nominal point has a 5.84-point realized coverage gap. [Summary](../results/public/rb-world-002/summary.json)
+
+## Rewards, identifier scans and release limits
+
+At `cov_85`, the heuristic earned positive valid-trace operational reward on 221/288 tasks while independently passing the semantic contract on 173/288. The 48-case gap consists of wrong-entity writes with a positive reward on source and replica. The replica grader was evaluating the corrupted visible target. Each unchanged positive reward contributes zero binary disagreement even though the state mutation is harmful. A disagreement on a different trace still adds to the count. L5 at this point had 231/288 operational passes and 231/288 independently verified semantic passes. [Workflow grader](../src/replicabench/v2/environment.py) · Private sealed PAIEC ledger (archived privately)
+
+The primary L5 controlled scan observed zero surviving values among 2,677 planted canaries, 1,494 known names, 852 emails, 781 handles and 715 phone values. Denominators pool distinct normalized values within worlds and exclude values shorter than four characters. A known-value scan measures those literals under the scan rules. It does not measure novel identifiers, indirect linkage, membership inference or formal privacy. All 24 locked worlds were blocked for each scored deployable arm by the world gate, which checks for explicit resolver abstentions and eligible known identifiers. The exact-string arm creates per-string output without marking resolver abstentions and therefore shows zero gate blocks despite workflow failures. The Oracle uses gold information. Neither control certifies release readiness. [Scan and gate code](../src/replicabench/v2/evaluation.py) · [Summary](../results/public/rb-world-002/summary.json)
+
+## Resources, licensing and reproduction
+
+The sealed run records 228.55 wall seconds, 291.11 process CPU seconds and 659.02 MiB peak RSS on two reported CPUs, with zero GPU jobs or paid calls. The relational logistic fit took 0.1019 wall seconds and 0.2042 CPU seconds. L5 took 11.22–11.36 wall seconds and 22.23–22.56 CPU seconds per seed, with 9,537 parameters and zero recorded nonfinite events. Historical reproduction reported a clean replay matching scientific hashes. This release audit independently validated integrity, reconstruction of the frozen world inputs and targeted software checks. The training and test tournament were outside its execution scope. [Public derivatives manifest](../results/public/PUBLIC_DERIVATIVES_MANIFEST.json) · [Training report](../results/public/rb-world-002/training_report.json)
+
+V2 training and tests use procedurally generated fictional data. The checkpoint files are fitted in this project and contain no downloaded model weights. Verified release metadata lists Splink as MIT, PyTorch and scikit-learn as BSD-3-Clause, and DuckDB as MIT. NumPy lists multiple bundled licenses. The pinned dependencies and their notices remain relevant to distribution. External synthetic Privacy-Bench results apply to the detector commission and do not validate this resolver on external or customer data. [Splink metadata](https://pypi.org/project/splink/4.0.17/) · [PyTorch metadata](https://pypi.org/project/torch/2.5.1/) · [scikit-learn metadata](https://pypi.org/project/scikit-learn/1.9.1/) · [DuckDB metadata](https://pypi.org/project/duckdb/1.5.6/) · [NumPy metadata](https://pypi.org/project/numpy/2.5.5/) · [CPU pins](../requirements-v2.txt)

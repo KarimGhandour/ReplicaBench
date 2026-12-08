@@ -1,0 +1,52 @@
+name: CPU benchmark
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  v1-stdlib-cpu:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ['3.10', '3.12']
+    env:
+      PYTHONPATH: src
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: |
+          python -m unittest -v \
+            tests/test_demo.py \
+            tests/test_world.py \
+            tests/test_transform.py \
+            tests/test_environment.py \
+            tests/test_evaluation.py \
+            tests/test_runner.py \
+            tests/test_report.py \
+            tests/test_v2_world_and_leakage.py \
+            tests/test_v2_environment.py \
+            tests/test_detection.py
+      - run: python -m replicabench.demo
+      - run: python scripts/demo_walkthrough.py
+  v2-ml-cpu:
+    runs-on: ubuntu-latest
+    env:
+      PYTHONPATH: src
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements-v2.txt -r requirements-release-test.txt
+      - run: python -m unittest discover -s tests -v
+      - run: python scripts/demo_walkthrough.py --verify-only
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install ruff==0.15.7
+      - run: python -m ruff check src tests scripts

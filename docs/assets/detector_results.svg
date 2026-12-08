@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 411" width="1140" height="411" role="img" aria-label="RB-DETECT-002 · Contextual detection and V1 workflow replay">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#4b6473"/>
+  </marker>
+  <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#005f63"/>
+  </marker>
+  <marker id="arrow-warn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#b8332a"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="1140" height="411" rx="12" fill="#ffffff" stroke="#d6e2e7" stroke-width="1.2"/>
+<text x="28" y="37" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" font-weight="700" fill="#122430">RB-DETECT-002 · Contextual detection and V1 workflow replay</text>
+<text x="28" y="59" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#516775">External synthetic workspace test and a separate downstream check with the fixed V1 resolver.</text>
+<rect x="28" y="80" width="615" height="285" rx="8" fill="#f7fafb" stroke="#d6e2e7"/>
+<rect x="663" y="80" width="449" height="285" rx="8" fill="#f7fafb" stroke="#d6e2e7"/>
+<text x="46" y="107" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#122430">Privacy-Bench v2.5 · Exact PERSON F1</text>
+<text x="46" y="128" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#516775">600 documents · 842 annotated PERSON spans · 2 held-out exports</text>
+<text x="681" y="107" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#122430">V1 known fictional name survival</text>
+<text x="681" y="128" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#516775">Distinct names remaining in transformed artifacts</text>
+<text x="46" y="163" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#122430">D4 fine-tuned DeBERTa</text>
+<text x="625" y="163" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#122430">86.13%</text>
+<rect x="46" y="172" width="579" height="12" rx="4" fill="#e8eff2" stroke="#e8eff2"/>
+<rect x="46" y="172" width="498.69" height="12" rx="4" fill="#005f63" stroke="#005f63"/>
+<text x="46" y="206" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.7" font-weight="400" fill="#516775">95% interval 82.66%–88.91% · 11.32 docs/s CPU · threshold 0.30</text>
+<text x="46" y="244" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#122430">D3 GLiNER Multi-PII</text>
+<text x="625" y="244" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#122430">72.55%</text>
+<rect x="46" y="253" width="579" height="12" rx="4" fill="#e8eff2" stroke="#e8eff2"/>
+<rect x="46" y="253" width="420.08" height="12" rx="4" fill="#516775" stroke="#516775"/>
+<text x="46" y="287" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.7" font-weight="400" fill="#516775">95% interval 66.90%–77.22% · 1.16 docs/s CPU · threshold 0.40</text>
+<text x="46" y="329" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.7" font-weight="400" fill="#516775">Bootstrap intervals resample the two held-out exports.</text>
+<text x="681" y="163" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#122430">D0 legacy regex</text>
+<text x="1094" y="163" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#122430">794/950 · 83.58%</text>
+<rect x="681" y="172" width="413" height="12" rx="4" fill="#e8eff2" stroke="#e8eff2"/>
+<rect x="681" y="172" width="345.18" height="12" rx="4" fill="#b8332a" stroke="#b8332a"/>
+<text x="681" y="230" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#122430">D4 fine-tuned DeBERTa</text>
+<text x="1094" y="230" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#122430">0/950 · 0.00%</text>
+<rect x="681" y="239" width="413" height="12" rx="4" fill="#e8eff2" stroke="#e8eff2"/>
+<text x="681" y="290" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#122430">D4 valid workflow successes  300/300</text>
+<text x="681" y="310" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#122430">D4 reward disagreements  0/900</text>
+<text x="681" y="330" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#122430">D4 eligible V1 worlds  0/30</text>
+<text x="28" y="389" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#516775">0/8 detector configurations cleared every prospective target. Known-name survival is an empirical scan of this fixture.</text>
+</svg>

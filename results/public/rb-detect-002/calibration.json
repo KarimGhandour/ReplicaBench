@@ -1,0 +1,2960 @@
+{
+  "D0_legacy_regex": {
+    "dev_person_exact_at_frozen": {
+      "f1": 0.0,
+      "f5": 0.0,
+      "fn": 1547,
+      "fp": 2,
+      "precision": 0.0,
+      "predicted": 2,
+      "recall": 0.0,
+      "support": 1547,
+      "tp": 0,
+      "unknown_unannotated": 0
+    },
+    "dev_post_calibration_exact": {
+      "bins": [
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.0,
+          "mean_score": null,
+          "upper": 0.1
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.1,
+          "mean_score": null,
+          "upper": 0.2
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.2,
+          "mean_score": null,
+          "upper": 0.3
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.3,
+          "mean_score": null,
+          "upper": 0.4
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.4,
+          "mean_score": null,
+          "upper": 0.5
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.5,
+          "mean_score": null,
+          "upper": 0.6
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.6,
+          "mean_score": null,
+          "upper": 0.7
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.7,
+          "mean_score": null,
+          "upper": 0.8
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.8,
+          "mean_score": null,
+          "upper": 0.9
+        },
+        {
+          "count": 837,
+          "empirical_rate": 0.997610513739546,
+          "lower": 0.9,
+          "mean_score": 0.9897849462365664,
+          "upper": 1.0
+        }
+      ],
+      "brier": 0.002035244922341698,
+      "count": 837,
+      "ece": 0.007825567502979604,
+      "nll": 0.015528316157301884,
+      "positive_count": 835
+    },
+    "dev_raw_calibration_exact": {
+      "bins": [
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.0,
+          "mean_score": null,
+          "upper": 0.1
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.1,
+          "mean_score": null,
+          "upper": 0.2
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.2,
+          "mean_score": null,
+          "upper": 0.3
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.3,
+          "mean_score": null,
+          "upper": 0.4
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.4,
+          "mean_score": null,
+          "upper": 0.5
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.5,
+          "mean_score": null,
+          "upper": 0.6
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.6,
+          "mean_score": null,
+          "upper": 0.7
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.7,
+          "mean_score": null,
+          "upper": 0.8
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.8,
+          "mean_score": null,
+          "upper": 0.9
+        },
+        {
+          "count": 837,
+          "empirical_rate": 0.997610513739546,
+          "lower": 0.9,
+          "mean_score": 0.9897849462365664,
+          "upper": 1.0
+        }
+      ],
+      "brier": 0.002035244922341698,
+      "count": 837,
+      "ece": 0.007825567502979604,
+      "nll": 0.015528316157301884,
+      "positive_count": 835
+    },
+    "dev_risk_coverage": [],
+    "frozen_threshold": 0.5,
+    "met_dev_precision_guard": true,
+    "temperature_fit": {
+      "nll_after": null,
+      "nll_before": null,
+      "temperature": 1.0
+    }
+  },
+  "D1_improved_rules": {
+    "dev_person_exact_at_frozen": {
+      "f1": 0.476976542137272,
+      "f5": 0.36200862287598284,
+      "fn": 998,
+      "fp": 206,
+      "precision": 0.7271523178807947,
+      "predicted": 755,
+      "recall": 0.35488041370394313,
+      "support": 1547,
+      "tp": 549,
+      "unknown_unannotated": 0
+    },
+    "dev_post_calibration_exact": {
+      "bins": [
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.0,
+          "mean_score": null,
+          "upper": 0.1
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.1,
+          "mean_score": null,
+          "upper": 0.2
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.2,
+          "mean_score": null,
+          "upper": 0.3
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.3,
+          "mean_score": null,
+          "upper": 0.4
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.4,
+          "mean_score": null,
+          "upper": 0.5
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.5,
+          "mean_score": null,
+          "upper": 0.6
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.6,
+          "mean_score": null,
+          "upper": 0.7
+        },
+        {
+          "count": 216,
+          "empirical_rate": 0.19444444444444445,
+          "lower": 0.7,
+          "mean_score": 0.7638888888888887,
+          "upper": 0.8
+        },
+        {
+          "count": 331,
+          "empirical_rate": 0.9637462235649547,
+          "lower": 0.8,
+          "mean_score": 0.8794561933534709,
+          "upper": 0.9
+        },
+        {
+          "count": 1497,
+          "empirical_rate": 0.9692718770875084,
+          "lower": 0.9,
+          "mean_score": 0.9611623246493083,
+          "upper": 1.0
+        }
+      ],
+      "brier": 0.07791213307240712,
+      "count": 2044,
+      "ece": 0.07976516634050226,
+      "nll": 0.24444343953982184,
+      "positive_count": 1812
+    },
+    "dev_raw_calibration_exact": {
+      "bins": [
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.0,
+          "mean_score": null,
+          "upper": 0.1
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.1,
+          "mean_score": null,
+          "upper": 0.2
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.2,
+          "mean_score": null,
+          "upper": 0.3
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.3,
+          "mean_score": null,
+          "upper": 0.4
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.4,
+          "mean_score": null,
+          "upper": 0.5
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.5,
+          "mean_score": null,
+          "upper": 0.6
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.6,
+          "mean_score": null,
+          "upper": 0.7
+        },
+        {
+          "count": 216,
+          "empirical_rate": 0.19444444444444445,
+          "lower": 0.7,
+          "mean_score": 0.7638888888888887,
+          "upper": 0.8
+        },
+        {
+          "count": 331,
+          "empirical_rate": 0.9637462235649547,
+          "lower": 0.8,
+          "mean_score": 0.8794561933534709,
+          "upper": 0.9
+        },
+        {
+          "count": 1497,
+          "empirical_rate": 0.9692718770875084,
+          "lower": 0.9,
+          "mean_score": 0.9611623246493083,
+          "upper": 1.0
+        }
+      ],
+      "brier": 0.07791213307240712,
+      "count": 2044,
+      "ece": 0.07976516634050226,
+      "nll": 0.24444343953982184,
+      "positive_count": 1812
+    },
+    "dev_risk_coverage": [],
+    "frozen_threshold": 0.5,
+    "met_dev_precision_guard": true,
+    "temperature_fit": {
+      "nll_after": null,
+      "nll_before": null,
+      "temperature": 1.0
+    }
+  },
+  "D2_presidio_spacy": {
+    "dev_person_exact_at_frozen": {
+      "f1": 0.5421195652173914,
+      "f5": 0.517768017568377,
+      "fn": 749,
+      "fp": 599,
+      "precision": 0.5712240515390121,
+      "predicted": 1397,
+      "recall": 0.5158371040723982,
+      "support": 1547,
+      "tp": 798,
+      "unknown_unannotated": 0
+    },
+    "dev_post_calibration_exact": {
+      "bins": [
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.0,
+          "mean_score": null,
+          "upper": 0.1
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.1,
+          "mean_score": null,
+          "upper": 0.2
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.2,
+          "mean_score": null,
+          "upper": 0.3
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.3,
+          "mean_score": null,
+          "upper": 0.4
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.4,
+          "mean_score": null,
+          "upper": 0.5
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.5,
+          "mean_score": null,
+          "upper": 0.6
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.6,
+          "mean_score": null,
+          "upper": 0.7
+        },
+        {
+          "count": 1733,
+          "empirical_rate": 0.6399307559145989,
+          "lower": 0.7,
+          "mean_score": 0.7473927333312478,
+          "upper": 0.8
+        },
+        {
+          "count": 835,
+          "empirical_rate": 1.0,
+          "lower": 0.8,
+          "mean_score": 0.8631073863392961,
+          "upper": 0.9
+        },
+        {
+          "count": 118,
+          "empirical_rate": 0.9915254237288136,
+          "lower": 0.9,
+          "mean_score": 0.9998230921222986,
+          "upper": 1.0
+        }
+      ],
+      "brier": 0.16231452494691456,
+      "count": 2686,
+      "ece": 0.11225467763967659,
+      "nll": 0.4888537358439712,
+      "positive_count": 2061
+    },
+    "dev_raw_calibration_exact": {
+      "bins": [
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.0,
+          "mean_score": null,
+          "upper": 0.1
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.1,
+          "mean_score": null,
+          "upper": 0.2
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.2,
+          "mean_score": null,
+          "upper": 0.3
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.3,
+          "mean_score": null,
+          "upper": 0.4
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.4,
+          "mean_score": null,
+          "upper": 0.5
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.5,
+          "mean_score": null,
+          "upper": 0.6
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.6,
+          "mean_score": null,
+          "upper": 0.7
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.7,
+          "mean_score": null,
+          "upper": 0.8
+        },
+        {
+          "count": 1733,
+          "empirical_rate": 0.6399307559145989,
+          "lower": 0.8,
+          "mean_score": 0.8499999999999834,
+          "upper": 0.9
+        },
+        {
+          "count": 953,
+          "empirical_rate": 0.9989506820566632,
+          "lower": 0.9,
+          "mean_score": 0.956190975865697,
+          "upper": 1.0
+        }
+      ],
+      "brier": 0.1782874162323143,
+      "count": 2686,
+      "ece": 0.1507073715562033,
+      "nll": 0.5297782470390524,
+      "positive_count": 2061
+    },
+    "dev_risk_coverage": [
+      {
+        "distractor_fp_rate": 0.08085977482088025,
+        "non_pii_token_mask_rate": 0.020141711326115887,
+        "overall_f1": 0.7464686707714596,
+        "overall_f5": 0.7282091702225968,
+        "person_distinct_survival": 0.3368237347294939,
+        "person_doc_leakage": 0.5226917057902973,
+        "person_f1": 0.5421195652173914,
+        "person_f5": 0.517768017568377,
+        "person_precision": 0.5712240515390121,
+        "person_recall": 0.5158371040723982,
+        "predicted_person_spans": 1397,
+        "threshold": 0.1
+      },
+      {
+        "distractor_fp_rate": 0.08085977482088025,
+        "non_pii_token_mask_rate": 0.020141711326115887,
+        "overall_f1": 0.7464686707714596,
+        "overall_f5": 0.7282091702225968,
+        "person_distinct_survival": 0.3368237347294939,
+        "person_doc_leakage": 0.5226917057902973,
+        "person_f1": 0.5421195652173914,
+        "person_f5": 0.517768017568377,
+        "person_precision": 0.5712240515390121,
+        "person_recall": 0.5158371040723982,
+        "predicted_person_spans": 1397,
+        "threshold": 0.15
+      },
+      {
+        "distractor_fp_rate": 0.08085977482088025,
+        "non_pii_token_mask_rate": 0.020141711326115887,
+        "overall_f1": 0.7464686707714596,
+        "overall_f5": 0.7282091702225968,
+        "person_distinct_survival": 0.3368237347294939,
+        "person_doc_leakage": 0.5226917057902973,
+        "person_f1": 0.5421195652173914,
+        "person_f5": 0.517768017568377,
+        "person_precision": 0.5712240515390121,
+        "person_recall": 0.5158371040723982,
+        "predicted_person_spans": 1397,
+        "threshold": 0.2
+      },
+      {
+        "distractor_fp_rate": 0.08085977482088025,
+        "non_pii_token_mask_rate": 0.020141711326115887,
+        "overall_f1": 0.7464686707714596,
+        "overall_f5": 0.7282091702225968,
+        "person_distinct_survival": 0.3368237347294939,
+        "person_doc_leakage": 0.5226917057902973,
+        "person_f1": 0.5421195652173914,
+        "person_f5": 0.517768017568377,
+        "person_precision": 0.5712240515390121,
+        "person_recall": 0.5158371040723982,
+        "predicted_person_spans": 1397,
+        "threshold": 0.25
+      },
+      {
+        "distractor_fp_rate": 0.08085977482088025,
+        "non_pii_token_mask_rate": 0.020141711326115887,
+        "overall_f1": 0.7464686707714596,
+        "overall_f5": 0.7282091702225968,
+        "person_distinct_survival": 0.3368237347294939,
+        "person_doc_leakage": 0.5226917057902973,
+        "person_f1": 0.5421195652173914,
+        "person_f5": 0.517768017568377,
+        "person_precision": 0.5712240515390121,
+        "person_recall": 0.5158371040723982,
+        "predicted_person_spans": 1397,
+        "threshold": 0.3
+      },
+      {
+        "distractor_fp_rate": 0.08085977482088025,
+        "non_pii_token_mask_rate": 0.020141711326115887,
+        "overall_f1": 0.7464686707714596,
+        "overall_f5": 0.7282091702225968,
+        "person_distinct_survival": 0.3368237347294939,
+        "person_doc_leakage": 0.5226917057902973,
+        "person_f1": 0.5421195652173914,
+        "person_f5": 0.517768017568377,
+        "person_precision": 0.5712240515390121,
+        "person_recall": 0.5158371040723982,
+        "predicted_person_spans": 1397,
+        "threshold": 0.35
+      },
+      {
+        "distractor_fp_rate": 0.08085977482088025,
+        "non_pii_token_mask_rate": 0.020141711326115887,
+        "overall_f1": 0.7464686707714596,
+        "overall_f5": 0.7282091702225968,
+        "person_distinct_survival": 0.3368237347294939,
+        "person_doc_leakage": 0.5226917057902973,
+        "person_f1": 0.5421195652173914,
+        "person_f5": 0.517768017568377,
+        "person_precision": 0.5712240515390121,
+        "person_recall": 0.5158371040723982,
+        "predicted_person_spans": 1397,
+        "threshold": 0.4
+      },
+      {
+        "distractor_fp_rate": 0.08085977482088025,
+        "non_pii_token_mask_rate": 0.020141711326115887,
+        "overall_f1": 0.7464686707714596,
+        "overall_f5": 0.7282091702225968,
+        "person_distinct_survival": 0.3368237347294939,
+        "person_doc_leakage": 0.5226917057902973,
+        "person_f1": 0.5421195652173914,
+        "person_f5": 0.517768017568377,
+        "person_precision": 0.5712240515390121,
+        "person_recall": 0.5158371040723982,
+        "predicted_person_spans": 1397,
+        "threshold": 0.45
+      },
+      {
+        "distractor_fp_rate": 0.08085977482088025,
+        "non_pii_token_mask_rate": 0.020141711326115887,
+        "overall_f1": 0.7464686707714596,
+        "overall_f5": 0.7282091702225968,
+        "person_distinct_survival": 0.3368237347294939,
+        "person_doc_leakage": 0.5226917057902973,
+        "person_f1": 0.5421195652173914,
+        "person_f5": 0.517768017568377,
+        "person_precision": 0.5712240515390121,
+        "person_recall": 0.5158371040723982,
+        "predicted_person_spans": 1397,
+        "threshold": 0.5
+      },
+      {
+        "distractor_fp_rate": 0.08085977482088025,
+        "non_pii_token_mask_rate": 0.020141711326115887,
+        "overall_f1": 0.7464686707714596,
+        "overall_f5": 0.7282091702225968,
+        "person_distinct_survival": 0.3368237347294939,
+        "person_doc_leakage": 0.5226917057902973,
+        "person_f1": 0.5421195652173914,
+        "person_f5": 0.517768017568377,
+        "person_precision": 0.5712240515390121,
+        "person_recall": 0.5158371040723982,
+        "predicted_person_spans": 1397,
+        "threshold": 0.55
+      },
+      {
+        "distractor_fp_rate": 0.08085977482088025,
+        "non_pii_token_mask_rate": 0.020141711326115887,
+        "overall_f1": 0.7464686707714596,
+        "overall_f5": 0.7282091702225968,
+        "person_distinct_survival": 0.3368237347294939,
+        "person_doc_leakage": 0.5226917057902973,
+        "person_f1": 0.5421195652173914,
+        "person_f5": 0.517768017568377,
+        "person_precision": 0.5712240515390121,
+        "person_recall": 0.5158371040723982,
+        "predicted_person_spans": 1397,
+        "threshold": 0.6
+      },
+      {
+        "distractor_fp_rate": 0.08085977482088025,
+        "non_pii_token_mask_rate": 0.020141711326115887,
+        "overall_f1": 0.7464686707714596,
+        "overall_f5": 0.7282091702225968,
+        "person_distinct_survival": 0.3368237347294939,
+        "person_doc_leakage": 0.5226917057902973,
+        "person_f1": 0.5421195652173914,
+        "person_f5": 0.517768017568377,
+        "person_precision": 0.5712240515390121,
+        "person_recall": 0.5158371040723982,
+        "predicted_person_spans": 1397,
+        "threshold": 0.65
+      },
+      {
+        "distractor_fp_rate": 0.08085977482088025,
+        "non_pii_token_mask_rate": 0.020141711326115887,
+        "overall_f1": 0.7464686707714596,
+        "overall_f5": 0.7282091702225968,
+        "person_distinct_survival": 0.3368237347294939,
+        "person_doc_leakage": 0.5226917057902973,
+        "person_f1": 0.5421195652173914,
+        "person_f5": 0.517768017568377,
+        "person_precision": 0.5712240515390121,
+        "person_recall": 0.5158371040723982,
+        "predicted_person_spans": 1397,
+        "threshold": 0.7
+      },
+      {
+        "distractor_fp_rate": 0.0,
+        "non_pii_token_mask_rate": 0.00010790202496133511,
+        "overall_f1": 0.5025072578516758,
+        "overall_f5": 0.34448109334335375,
+        "person_distinct_survival": 1.0,
+        "person_doc_leakage": 1.0,
+        "person_f1": null,
+        "person_f5": null,
+        "person_precision": null,
+        "person_recall": 0.0,
+        "predicted_person_spans": 0,
+        "threshold": 0.75
+      },
+      {
+        "distractor_fp_rate": 0.0,
+        "non_pii_token_mask_rate": 0.00010790202496133511,
+        "overall_f1": 0.5025072578516758,
+        "overall_f5": 0.34448109334335375,
+        "person_distinct_survival": 1.0,
+        "person_doc_leakage": 1.0,
+        "person_f1": null,
+        "person_f5": null,
+        "person_precision": null,
+        "person_recall": 0.0,
+        "predicted_person_spans": 0,
+        "threshold": 0.8
+      },
+      {
+        "distractor_fp_rate": 0.0,
+        "non_pii_token_mask_rate": 0.00010790202496133511,
+        "overall_f1": 0.5025072578516758,
+        "overall_f5": 0.34448109334335375,
+        "person_distinct_survival": 1.0,
+        "person_doc_leakage": 1.0,
+        "person_f1": null,
+        "person_f5": null,
+        "person_precision": null,
+        "person_recall": 0.0,
+        "predicted_person_spans": 0,
+        "threshold": 0.85
+      },
+      {
+        "distractor_fp_rate": 0.0,
+        "non_pii_token_mask_rate": 0.00010790202496133511,
+        "overall_f1": 0.0792146242383209,
+        "overall_f5": 0.04283421104508715,
+        "person_distinct_survival": 1.0,
+        "person_doc_leakage": 1.0,
+        "person_f1": null,
+        "person_f5": null,
+        "person_precision": null,
+        "person_recall": 0.0,
+        "predicted_person_spans": 0,
+        "threshold": 0.9
+      },
+      {
+        "distractor_fp_rate": 0.0,
+        "non_pii_token_mask_rate": 0.00010790202496133511,
+        "overall_f1": 0.0792146242383209,
+        "overall_f5": 0.04283421104508715,
+        "person_distinct_survival": 1.0,
+        "person_doc_leakage": 1.0,
+        "person_f1": null,
+        "person_f5": null,
+        "person_precision": null,
+        "person_recall": 0.0,
+        "predicted_person_spans": 0,
+        "threshold": 0.95
+      }
+    ],
+    "frozen_threshold": 0.1,
+    "met_dev_precision_guard": false,
+    "temperature_fit": {
+      "nll_after": 0.4888537358439853,
+      "nll_before": 0.528921031926062,
+      "temperature": 1.599072
+    }
+  },
+  "D3_gliner_multi_pii": {
+    "dev_person_exact_at_frozen": {
+      "f1": 0.8439458924447376,
+      "f5": 0.8280584675913244,
+      "fn": 268,
+      "fp": 205,
+      "precision": 0.8618598382749326,
+      "predicted": 1484,
+      "recall": 0.8267614738202973,
+      "support": 1547,
+      "tp": 1279,
+      "unknown_unannotated": 0
+    },
+    "dev_post_calibration_exact": {
+      "bins": [
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.0,
+          "mean_score": null,
+          "upper": 0.1
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.1,
+          "mean_score": null,
+          "upper": 0.2
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.2,
+          "mean_score": null,
+          "upper": 0.3
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.3,
+          "mean_score": null,
+          "upper": 0.4
+        },
+        {
+          "count": 171,
+          "empirical_rate": 0.23976608187134502,
+          "lower": 0.4,
+          "mean_score": 0.44897482335478717,
+          "upper": 0.5
+        },
+        {
+          "count": 120,
+          "empirical_rate": 0.4,
+          "lower": 0.5,
+          "mean_score": 0.5503193439359811,
+          "upper": 0.6
+        },
+        {
+          "count": 140,
+          "empirical_rate": 0.4142857142857143,
+          "lower": 0.6,
+          "mean_score": 0.6561373405428935,
+          "upper": 0.7
+        },
+        {
+          "count": 187,
+          "empirical_rate": 0.5775401069518716,
+          "lower": 0.7,
+          "mean_score": 0.7556277129168187,
+          "upper": 0.8
+        },
+        {
+          "count": 352,
+          "empirical_rate": 0.8465909090909091,
+          "lower": 0.8,
+          "mean_score": 0.8549530377131928,
+          "upper": 0.9
+        },
+        {
+          "count": 1642,
+          "empirical_rate": 0.9725943970767357,
+          "lower": 0.9,
+          "mean_score": 0.9652520219851901,
+          "upper": 1.0
+        }
+      ],
+      "brier": 0.09637580450530793,
+      "count": 2612,
+      "ece": 0.052057532631239745,
+      "nll": 0.304748485217666,
+      "positive_count": 2150
+    },
+    "dev_raw_calibration_exact": {
+      "bins": [
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.0,
+          "mean_score": null,
+          "upper": 0.1
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.1,
+          "mean_score": null,
+          "upper": 0.2
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.2,
+          "mean_score": null,
+          "upper": 0.3
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.3,
+          "mean_score": null,
+          "upper": 0.4
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.4,
+          "mean_score": null,
+          "upper": 0.5
+        },
+        {
+          "count": 99,
+          "empirical_rate": 0.42424242424242425,
+          "lower": 0.5,
+          "mean_score": 0.5521009292929292,
+          "upper": 0.6
+        },
+        {
+          "count": 92,
+          "empirical_rate": 0.358695652173913,
+          "lower": 0.6,
+          "mean_score": 0.650612597826087,
+          "upper": 0.7
+        },
+        {
+          "count": 151,
+          "empirical_rate": 0.47019867549668876,
+          "lower": 0.7,
+          "mean_score": 0.7492226158940402,
+          "upper": 0.8
+        },
+        {
+          "count": 271,
+          "empirical_rate": 0.7527675276752768,
+          "lower": 0.8,
+          "mean_score": 0.8586440147601477,
+          "upper": 0.9
+        },
+        {
+          "count": 1828,
+          "empirical_rate": 0.962253829321663,
+          "lower": 0.9,
+          "mean_score": 0.9770078019693672,
+          "upper": 1.0
+        }
+      ],
+      "brier": 0.09020294540290164,
+      "count": 2441,
+      "ece": 0.056251436296601114,
+      "nll": 0.2913619242355368,
+      "positive_count": 2109
+    },
+    "dev_risk_coverage": [
+      {
+        "distractor_fp_rate": 0.042988741044012284,
+        "non_pii_token_mask_rate": 0.026939538898679997,
+        "overall_f1": 0.7447848761408083,
+        "overall_f5": 0.8006738544474393,
+        "person_distinct_survival": 0.13263525305410123,
+        "person_doc_leakage": 0.13145539906103287,
+        "person_f1": 0.8059612518628912,
+        "person_f5": 0.8683150952251562,
+        "person_precision": 0.7477876106194691,
+        "person_recall": 0.8739495798319328,
+        "predicted_person_spans": 1808,
+        "threshold": 0.1
+      },
+      {
+        "distractor_fp_rate": 0.0368474923234391,
+        "non_pii_token_mask_rate": 0.02118476423407546,
+        "overall_f1": 0.7585516435841816,
+        "overall_f5": 0.7980069405998083,
+        "person_distinct_survival": 0.14834205933682373,
+        "person_doc_leakage": 0.1564945226917058,
+        "person_f1": 0.8219429972418021,
+        "person_f5": 0.8632121017058255,
+        "person_precision": 0.7814685314685315,
+        "person_recall": 0.8668390433096316,
+        "predicted_person_spans": 1716,
+        "threshold": 0.15
+      },
+      {
+        "distractor_fp_rate": 0.033776867963152504,
+        "non_pii_token_mask_rate": 0.01787576880192785,
+        "overall_f1": 0.7661386475898485,
+        "overall_f5": 0.790883884493136,
+        "person_distinct_survival": 0.18324607329842932,
+        "person_doc_leakage": 0.19405320813771518,
+        "person_f1": 0.8259918775382692,
+        "person_f5": 0.8522899154454612,
+        "person_precision": 0.7992744860943168,
+        "person_recall": 0.8545572074983839,
+        "predicted_person_spans": 1654,
+        "threshold": 0.2
+      },
+      {
+        "distractor_fp_rate": 0.03172978505629478,
+        "non_pii_token_mask_rate": 0.01564579361939359,
+        "overall_f1": 0.7741487143849896,
+        "overall_f5": 0.7847195881874831,
+        "person_distinct_survival": 0.19895287958115182,
+        "person_doc_leakage": 0.215962441314554,
+        "person_f1": 0.8312678741658722,
+        "person_f5": 0.8443947858472998,
+        "person_precision": 0.8175,
+        "person_recall": 0.8455074337427279,
+        "predicted_person_spans": 1600,
+        "threshold": 0.25
+      },
+      {
+        "distractor_fp_rate": 0.028659160696008188,
+        "non_pii_token_mask_rate": 0.013919361220012229,
+        "overall_f1": 0.7775217160078001,
+        "overall_f5": 0.7735974492910928,
+        "person_distinct_survival": 0.22164048865619546,
+        "person_doc_leakage": 0.2519561815336463,
+        "person_f1": 0.8338173604388514,
+        "person_f5": 0.8350610286623412,
+        "person_precision": 0.8324742268041238,
+        "person_recall": 0.8351648351648352,
+        "predicted_person_spans": 1552,
+        "threshold": 0.3
+      },
+      {
+        "distractor_fp_rate": 0.027635619242579325,
+        "non_pii_token_mask_rate": 0.01258856957882243,
+        "overall_f1": 0.7832973362131032,
+        "overall_f5": 0.7684868242325456,
+        "person_distinct_survival": 0.23211169284467714,
+        "person_doc_leakage": 0.2644757433489828,
+        "person_f1": 0.8381634646694889,
+        "person_f5": 0.8324087663872235,
+        "person_precision": 0.844488188976378,
+        "person_recall": 0.8319327731092437,
+        "predicted_person_spans": 1524,
+        "threshold": 0.35
+      },
+      {
+        "distractor_fp_rate": 0.02354145342886387,
+        "non_pii_token_mask_rate": 0.010538431104557062,
+        "overall_f1": 0.7892804698972099,
+        "overall_f5": 0.7604200674719774,
+        "person_distinct_survival": 0.23734729493891799,
+        "person_doc_leakage": 0.27856025039123633,
+        "person_f1": 0.8439458924447376,
+        "person_f5": 0.8280584675913244,
+        "person_precision": 0.8618598382749326,
+        "person_recall": 0.8267614738202973,
+        "predicted_person_spans": 1484,
+        "threshold": 0.4
+      },
+      {
+        "distractor_fp_rate": 0.02047082906857728,
+        "non_pii_token_mask_rate": 0.009315541488328598,
+        "overall_f1": 0.7925373134328356,
+        "overall_f5": 0.7521246458923513,
+        "person_distinct_survival": 0.2547993019197208,
+        "person_doc_leakage": 0.29890453834115804,
+        "person_f1": 0.8456152050683562,
+        "person_f5": 0.821591447155282,
+        "person_precision": 0.8732782369146006,
+        "person_recall": 0.8196509372979961,
+        "predicted_person_spans": 1452,
+        "threshold": 0.45
+      },
+      {
+        "distractor_fp_rate": 0.017400204708290685,
+        "non_pii_token_mask_rate": 0.008308455922022803,
+        "overall_f1": 0.7993177942012507,
+        "overall_f5": 0.7476581993700658,
+        "person_distinct_survival": 0.26352530541012215,
+        "person_doc_leakage": 0.30985915492957744,
+        "person_f1": 0.8485052065838092,
+        "person_f5": 0.8188006482982172,
+        "person_precision": 0.8832167832167832,
+        "person_recall": 0.8164188752424046,
+        "predicted_person_spans": 1430,
+        "threshold": 0.5
+      },
+      {
+        "distractor_fp_rate": 0.016376663254861822,
+        "non_pii_token_mask_rate": 0.007661043772254792,
+        "overall_f1": 0.8002298410266233,
+        "overall_f5": 0.7411339291805963,
+        "person_distinct_survival": 0.27399650959860383,
+        "person_doc_leakage": 0.3333333333333333,
+        "person_f1": 0.8462059620596207,
+        "person_f5": 0.8102295409181638,
+        "person_precision": 0.8889679715302491,
+        "person_recall": 0.8073691014867486,
+        "predicted_person_spans": 1405,
+        "threshold": 0.55
+      },
+      {
+        "distractor_fp_rate": 0.015353121801432957,
+        "non_pii_token_mask_rate": 0.00683379491421789,
+        "overall_f1": 0.7993019197207679,
+        "overall_f5": 0.731839226451428,
+        "person_distinct_survival": 0.2949389179755672,
+        "person_doc_leakage": 0.35837245696400627,
+        "person_f1": 0.8421413864104325,
+        "person_f5": 0.7967134508765795,
+        "person_precision": 0.8975859546452085,
+        "person_recall": 0.793148028442146,
+        "predicted_person_spans": 1367,
+        "threshold": 0.6
+      },
+      {
+        "distractor_fp_rate": 0.014329580348004094,
+        "non_pii_token_mask_rate": 0.006042513397834766,
+        "overall_f1": 0.8002354788069074,
+        "overall_f5": 0.7246309458720612,
+        "person_distinct_survival": 0.3019197207678883,
+        "person_doc_leakage": 0.37715179968701096,
+        "person_f1": 0.8404993065187241,
+        "person_f5": 0.7875637308807357,
+        "person_precision": 0.906507105459985,
+        "person_recall": 0.7834518422753717,
+        "predicted_person_spans": 1337,
+        "threshold": 0.65
+      },
+      {
+        "distractor_fp_rate": 0.01330603889457523,
+        "non_pii_token_mask_rate": 0.004783656439952523,
+        "overall_f1": 0.7984851504883397,
+        "overall_f5": 0.712606559844556,
+        "person_distinct_survival": 0.343804537521815,
+        "person_doc_leakage": 0.4241001564945227,
+        "person_f1": 0.8349240014139272,
+        "person_f5": 0.7684761118202067,
+        "person_precision": 0.9212168486739469,
+        "person_recall": 0.7634130575307045,
+        "predicted_person_spans": 1282,
+        "threshold": 0.7
+      },
+      {
+        "distractor_fp_rate": 0.009211873080859774,
+        "non_pii_token_mask_rate": 0.0037765708736467287,
+        "overall_f1": 0.7965175136667341,
+        "overall_f5": 0.7005465528813885,
+        "person_distinct_survival": 0.3682373472949389,
+        "person_doc_leakage": 0.4538341158059468,
+        "person_f1": 0.8286022278117139,
+        "person_f5": 0.7511212447696124,
+        "person_precision": 0.9328478964401294,
+        "person_recall": 0.7453135100193924,
+        "predicted_person_spans": 1236,
+        "threshold": 0.75
+      },
+      {
+        "distractor_fp_rate": 0.00511770726714432,
+        "non_pii_token_mask_rate": 0.002841419990648491,
+        "overall_f1": 0.7846790890269152,
+        "overall_f5": 0.6759129695173814,
+        "person_distinct_survival": 0.4328097731239092,
+        "person_doc_leakage": 0.5054773082942097,
+        "person_f1": 0.8138337012509198,
+        "person_f5": 0.7216784620790042,
+        "person_precision": 0.9444918872758327,
+        "person_recall": 0.7149321266968326,
+        "predicted_person_spans": 1171,
+        "threshold": 0.8
+      },
+      {
+        "distractor_fp_rate": 0.0020470829068577278,
+        "non_pii_token_mask_rate": 0.0020141711326115887,
+        "overall_f1": 0.7562593622940296,
+        "overall_f5": 0.6316180210896792,
+        "person_distinct_survival": 0.5026178010471204,
+        "person_doc_leakage": 0.5915492957746479,
+        "person_f1": 0.784627092846271,
+        "person_f5": 0.674263004326391,
+        "person_precision": 0.9537465309898242,
+        "person_recall": 0.6664511958629605,
+        "predicted_person_spans": 1081,
+        "threshold": 0.85
+      },
+      {
+        "distractor_fp_rate": 0.0,
+        "non_pii_token_mask_rate": 0.0011509549329209079,
+        "overall_f1": 0.7132648503796337,
+        "overall_f5": 0.5723856524496154,
+        "person_distinct_survival": 0.5968586387434555,
+        "person_doc_leakage": 0.6525821596244131,
+        "person_f1": 0.7457358191193971,
+        "person_f5": 0.6164089888773991,
+        "person_precision": 0.9650924024640657,
+        "person_recall": 0.6076276664511958,
+        "predicted_person_spans": 974,
+        "threshold": 0.9
+      },
+      {
+        "distractor_fp_rate": 0.0,
+        "non_pii_token_mask_rate": 0.0005754774664604539,
+        "overall_f1": 0.597051597051597,
+        "overall_f5": 0.43793495439043995,
+        "person_distinct_survival": 0.7452006980802792,
+        "person_doc_leakage": 0.8012519561815337,
+        "person_f1": 0.6241758241758242,
+        "person_f5": 0.4684922467832399,
+        "person_precision": 0.9752747252747253,
+        "person_recall": 0.45895281189398834,
+        "predicted_person_spans": 728,
+        "threshold": 0.95
+      }
+    ],
+    "frozen_threshold": 0.4,
+    "met_dev_precision_guard": true,
+    "temperature_fit": {
+      "nll_after": 0.3431694996753159,
+      "nll_before": 0.35050593786694917,
+      "temperature": 1.2516
+    }
+  },
+  "D3_gliner_pii_edge": {
+    "dev_person_exact_at_frozen": {
+      "f1": 0.7596675099385616,
+      "f5": 0.6849479884697331,
+      "fn": 496,
+      "fp": 169,
+      "precision": 0.8614754098360655,
+      "predicted": 1220,
+      "recall": 0.6793794440853265,
+      "support": 1547,
+      "tp": 1051,
+      "unknown_unannotated": 0
+    },
+    "dev_post_calibration_exact": {
+      "bins": [
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.0,
+          "mean_score": null,
+          "upper": 0.1
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.1,
+          "mean_score": null,
+          "upper": 0.2
+        },
+        {
+          "count": 154,
+          "empirical_rate": 0.3051948051948052,
+          "lower": 0.2,
+          "mean_score": 0.2750590525538814,
+          "upper": 0.3
+        },
+        {
+          "count": 267,
+          "empirical_rate": 0.43820224719101125,
+          "lower": 0.3,
+          "mean_score": 0.35204558826567506,
+          "upper": 0.4
+        },
+        {
+          "count": 259,
+          "empirical_rate": 0.4555984555984556,
+          "lower": 0.4,
+          "mean_score": 0.44567663514237604,
+          "upper": 0.5
+        },
+        {
+          "count": 284,
+          "empirical_rate": 0.5035211267605634,
+          "lower": 0.5,
+          "mean_score": 0.5513403606690033,
+          "upper": 0.6
+        },
+        {
+          "count": 312,
+          "empirical_rate": 0.5576923076923077,
+          "lower": 0.6,
+          "mean_score": 0.6501434362886286,
+          "upper": 0.7
+        },
+        {
+          "count": 301,
+          "empirical_rate": 0.6511627906976745,
+          "lower": 0.7,
+          "mean_score": 0.7509734282121869,
+          "upper": 0.8
+        },
+        {
+          "count": 409,
+          "empirical_rate": 0.8092909535452323,
+          "lower": 0.8,
+          "mean_score": 0.848896956242481,
+          "upper": 0.9
+        },
+        {
+          "count": 770,
+          "empirical_rate": 0.9558441558441558,
+          "lower": 0.9,
+          "mean_score": 0.9791210748234479,
+          "upper": 1.0
+        }
+      ],
+      "brier": 0.17402792554747676,
+      "count": 2756,
+      "ece": 0.049638963896603244,
+      "nll": 0.5043324400892557,
+      "positive_count": 1862
+    },
+    "dev_raw_calibration_exact": {
+      "bins": [
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.0,
+          "mean_score": null,
+          "upper": 0.1
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.1,
+          "mean_score": null,
+          "upper": 0.2
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.2,
+          "mean_score": null,
+          "upper": 0.3
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.3,
+          "mean_score": null,
+          "upper": 0.4
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.4,
+          "mean_score": null,
+          "upper": 0.5
+        },
+        {
+          "count": 777,
+          "empirical_rate": 0.5495495495495496,
+          "lower": 0.5,
+          "mean_score": 0.5487743758043755,
+          "upper": 0.6
+        },
+        {
+          "count": 590,
+          "empirical_rate": 0.7864406779661017,
+          "lower": 0.6,
+          "mean_score": 0.6449997898305083,
+          "upper": 0.7
+        },
+        {
+          "count": 204,
+          "empirical_rate": 0.9068627450980392,
+          "lower": 0.7,
+          "mean_score": 0.7422562205882351,
+          "upper": 0.8
+        },
+        {
+          "count": 49,
+          "empirical_rate": 1.0,
+          "lower": 0.8,
+          "mean_score": 0.8466036938775511,
+          "upper": 0.9
+        },
+        {
+          "count": 456,
+          "empirical_rate": 0.9978070175438597,
+          "lower": 0.9,
+          "mean_score": 0.9880677653508829,
+          "upper": 1.0
+        }
+      ],
+      "brier": 0.15707223888163493,
+      "count": 2076,
+      "ece": 0.062422776011559586,
+      "nll": 0.4630156116720597,
+      "positive_count": 1580
+    },
+    "dev_risk_coverage": [
+      {
+        "distractor_fp_rate": 0.11566018423746162,
+        "non_pii_token_mask_rate": 0.02931338344782937,
+        "overall_f1": 0.6395742622157716,
+        "overall_f5": 0.6942435871541103,
+        "person_distinct_survival": 0.16230366492146597,
+        "person_doc_leakage": 0.13615023474178403,
+        "person_f1": 0.7736598279285241,
+        "person_f5": 0.757011207970112,
+        "person_precision": 0.792542372881356,
+        "person_recall": 0.755656108597285,
+        "predicted_person_spans": 1475,
+        "threshold": 0.1
+      },
+      {
+        "distractor_fp_rate": 0.0931422722620266,
+        "non_pii_token_mask_rate": 0.02204798043376614,
+        "overall_f1": 0.6572247513066936,
+        "overall_f5": 0.6848300560848706,
+        "person_distinct_survival": 0.26352530541012215,
+        "person_doc_leakage": 0.21283255086071987,
+        "person_f1": 0.7791495198902606,
+        "person_f5": 0.7375886524822693,
+        "person_precision": 0.8298027757487217,
+        "person_recall": 0.7343244990303813,
+        "predicted_person_spans": 1369,
+        "threshold": 0.15
+      },
+      {
+        "distractor_fp_rate": 0.08393039918116683,
+        "non_pii_token_mask_rate": 0.018379311585080747,
+        "overall_f1": 0.6642323074247957,
+        "overall_f5": 0.6727629885524621,
+        "person_distinct_survival": 0.3507853403141361,
+        "person_doc_leakage": 0.2863849765258216,
+        "person_f1": 0.7736712425202394,
+        "person_f5": 0.7149040506392454,
+        "person_precision": 0.8493044822256569,
+        "person_recall": 0.7104072398190046,
+        "predicted_person_spans": 1294,
+        "threshold": 0.2
+      },
+      {
+        "distractor_fp_rate": 0.07062436028659161,
+        "non_pii_token_mask_rate": 0.014818544761356689,
+        "overall_f1": 0.6659513590844063,
+        "overall_f5": 0.6572716411426088,
+        "person_distinct_survival": 0.43106457242582896,
+        "person_doc_leakage": 0.350547730829421,
+        "person_f1": 0.7596675099385616,
+        "person_f5": 0.6849479884697331,
+        "person_precision": 0.8614754098360655,
+        "person_recall": 0.6793794440853265,
+        "predicted_person_spans": 1220,
+        "threshold": 0.25
+      },
+      {
+        "distractor_fp_rate": 0.06141248720573183,
+        "non_pii_token_mask_rate": 0.012156961478977088,
+        "overall_f1": 0.6675248253034204,
+        "overall_f5": 0.6420233463035018,
+        "person_distinct_survival": 0.5200698080279232,
+        "person_doc_leakage": 0.4131455399061033,
+        "person_f1": 0.7462908011869437,
+        "person_f5": 0.6567898754519887,
+        "person_precision": 0.8755439512619669,
+        "person_recall": 0.6502908855850033,
+        "predicted_person_spans": 1149,
+        "threshold": 0.3
+      },
+      {
+        "distractor_fp_rate": 0.05527123848515865,
+        "non_pii_token_mask_rate": 0.010538431104557062,
+        "overall_f1": 0.6646582564488797,
+        "overall_f5": 0.6254173764906303,
+        "person_distinct_survival": 0.5933682373472949,
+        "person_doc_leakage": 0.4569640062597809,
+        "person_f1": 0.7266514806378132,
+        "person_f5": 0.6257733514410745,
+        "person_precision": 0.8804047838086476,
+        "person_recall": 0.6186166774402069,
+        "predicted_person_spans": 1087,
+        "threshold": 0.35
+      },
+      {
+        "distractor_fp_rate": 0.04503582395087001,
+        "non_pii_token_mask_rate": 0.008991835413444593,
+        "overall_f1": 0.6567395087990717,
+        "overall_f5": 0.6028265173755718,
+        "person_distinct_survival": 0.6579406631762653,
+        "person_doc_leakage": 0.5086071987480438,
+        "person_f1": 0.701095461658842,
+        "person_f5": 0.5870375970164298,
+        "person_precision": 0.88800792864222,
+        "person_recall": 0.579185520361991,
+        "predicted_person_spans": 1009,
+        "threshold": 0.4
+      },
+      {
+        "distractor_fp_rate": 0.038894575230296824,
+        "non_pii_token_mask_rate": 0.007625076430601015,
+        "overall_f1": 0.6518017121242285,
+        "overall_f5": 0.5823470658256598,
+        "person_distinct_survival": 0.7207678883071553,
+        "person_doc_leakage": 0.568075117370892,
+        "person_f1": 0.675251509054326,
+        "person_f5": 0.5506778077903718,
+        "person_precision": 0.894456289978678,
+        "person_recall": 0.5423400129282482,
+        "predicted_person_spans": 938,
+        "threshold": 0.45
+      },
+      {
+        "distractor_fp_rate": 0.033776867963152504,
+        "non_pii_token_mask_rate": 0.006689925547602777,
+        "overall_f1": 0.6433224755700326,
+        "overall_f5": 0.5629247971935979,
+        "person_distinct_survival": 0.7731239092495636,
+        "person_doc_leakage": 0.6134585289514867,
+        "person_f1": 0.6490285241835468,
+        "person_f5": 0.5160947733077097,
+        "person_precision": 0.9002293577981652,
+        "person_recall": 0.5074337427278603,
+        "predicted_person_spans": 872,
+        "threshold": 0.5
+      },
+      {
+        "distractor_fp_rate": 0.0255885363357216,
+        "non_pii_token_mask_rate": 0.0054310685897205335,
+        "overall_f1": 0.6350472193074502,
+        "overall_f5": 0.5401419764104959,
+        "person_distinct_survival": 0.8254799301919721,
+        "person_doc_leakage": 0.6541471048513302,
+        "person_f1": 0.6157130657557642,
+        "person_f5": 0.47494299467950346,
+        "person_precision": 0.9069182389937107,
+        "person_recall": 0.4660633484162896,
+        "predicted_person_spans": 795,
+        "threshold": 0.55
+      },
+      {
+        "distractor_fp_rate": 0.022517911975435005,
+        "non_pii_token_mask_rate": 0.004567852390029853,
+        "overall_f1": 0.6210025929127053,
+        "overall_f5": 0.5139767787376878,
+        "person_distinct_survival": 0.8568935427574171,
+        "person_doc_leakage": 0.6917057902973396,
+        "person_f1": 0.5767359575409111,
+        "person_f5": 0.43037396227373126,
+        "person_precision": 0.9131652661064426,
+        "person_recall": 0.42146089204912734,
+        "predicted_person_spans": 714,
+        "threshold": 0.6
+      },
+      {
+        "distractor_fp_rate": 0.014329580348004094,
+        "non_pii_token_mask_rate": 0.0035607668237240585,
+        "overall_f1": 0.6055865921787709,
+        "overall_f5": 0.4856697776368574,
+        "person_distinct_survival": 0.8795811518324608,
+        "person_doc_leakage": 0.7261345852895149,
+        "person_f1": 0.5355994487827285,
+        "person_f5": 0.3856506805749904,
+        "person_precision": 0.9253968253968254,
+        "person_recall": 0.3768584356819651,
+        "predicted_person_spans": 630,
+        "threshold": 0.65
+      },
+      {
+        "distractor_fp_rate": 0.011258955987717503,
+        "non_pii_token_mask_rate": 0.0027694853073409343,
+        "overall_f1": 0.5852641334569045,
+        "overall_f5": 0.4536888643271622,
+        "person_distinct_survival": 0.8987783595113438,
+        "person_doc_leakage": 0.7746478873239436,
+        "person_f1": 0.48903717826501425,
+        "person_f5": 0.3400295722225055,
+        "person_precision": 0.9310344827586207,
+        "person_recall": 0.33160956690368454,
+        "predicted_person_spans": 551,
+        "threshold": 0.7
+      },
+      {
+        "distractor_fp_rate": 0.009211873080859774,
+        "non_pii_token_mask_rate": 0.002122073157572924,
+        "overall_f1": 0.5614793467819404,
+        "overall_f5": 0.42080633549316054,
+        "person_distinct_survival": 0.9197207678883071,
+        "person_doc_leakage": 0.8043818466353677,
+        "person_f1": 0.4389520514087988,
+        "person_f5": 0.29485836887946665,
+        "person_precision": 0.9327731092436975,
+        "person_recall": 0.2870071105365223,
+        "predicted_person_spans": 476,
+        "threshold": 0.75
+      },
+      {
+        "distractor_fp_rate": 0.008188331627430911,
+        "non_pii_token_mask_rate": 0.0018343344243426968,
+        "overall_f1": 0.5315068493150685,
+        "overall_f5": 0.38488325309729604,
+        "person_distinct_survival": 0.93717277486911,
+        "person_doc_leakage": 0.8309859154929577,
+        "person_f1": 0.3930399181166837,
+        "person_f5": 0.25546287293383146,
+        "person_precision": 0.9434889434889435,
+        "person_recall": 0.2482223658694247,
+        "predicted_person_spans": 407,
+        "threshold": 0.8
+      },
+      {
+        "distractor_fp_rate": 0.0030706243602865915,
+        "non_pii_token_mask_rate": 0.001186922274574686,
+        "overall_f1": 0.47491463094299974,
+        "overall_f5": 0.3270303738642846,
+        "person_distinct_survival": 0.9598603839441536,
+        "person_doc_leakage": 0.8685446009389671,
+        "person_f1": 0.3206024744486283,
+        "person_f5": 0.19873291097032347,
+        "person_precision": 0.9551282051282052,
+        "person_recall": 0.19263089851325146,
+        "predicted_person_spans": 312,
+        "threshold": 0.85
+      },
+      {
+        "distractor_fp_rate": 0.0030706243602865915,
+        "non_pii_token_mask_rate": 0.0006114448081142323,
+        "overall_f1": 0.4082085413200222,
+        "overall_f5": 0.2670015348123343,
+        "person_distinct_survival": 0.9842931937172775,
+        "person_doc_leakage": 0.8998435054773083,
+        "person_f1": 0.23709585933068633,
+        "person_f5": 0.139723843562778,
+        "person_precision": 0.9675925925925926,
+        "person_recall": 0.13510019392372333,
+        "predicted_person_spans": 216,
+        "threshold": 0.9
+      },
+      {
+        "distractor_fp_rate": 0.0,
+        "non_pii_token_mask_rate": 7.193468330755674e-05,
+        "overall_f1": 0.34843205574912894,
+        "overall_f5": 0.2181574089612351,
+        "person_distinct_survival": 0.9965095986038395,
+        "person_doc_leakage": 0.9420970266040689,
+        "person_f1": 0.12363636363636364,
+        "person_f5": 0.06838929289803497,
+        "person_precision": 0.9902912621359223,
+        "person_recall": 0.06593406593406594,
+        "predicted_person_spans": 103,
+        "threshold": 0.95
+      }
+    ],
+    "frozen_threshold": 0.25,
+    "met_dev_precision_guard": true,
+    "temperature_fit": {
+      "nll_after": 0.15169500516941545,
+      "nll_before": 0.24269163956024822,
+      "temperature": 0.351265
+    }
+  },
+  "D4_compute_matched": {
+    "dev_person_exact_at_frozen": {
+      "f1": 0.9223057644110276,
+      "f5": 0.949206349206349,
+      "fn": 75,
+      "fp": 173,
+      "precision": 0.8948328267477204,
+      "predicted": 1645,
+      "recall": 0.9515190691661279,
+      "support": 1547,
+      "tp": 1472,
+      "unknown_unannotated": 0
+    },
+    "dev_post_calibration_exact": {
+      "bins": [
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.0,
+          "mean_score": null,
+          "upper": 0.1
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.1,
+          "mean_score": null,
+          "upper": 0.2
+        },
+        {
+          "count": 25,
+          "empirical_rate": 0.16,
+          "lower": 0.2,
+          "mean_score": 0.2722311426014862,
+          "upper": 0.3
+        },
+        {
+          "count": 46,
+          "empirical_rate": 0.06521739130434782,
+          "lower": 0.3,
+          "mean_score": 0.35398441591594776,
+          "upper": 0.4
+        },
+        {
+          "count": 86,
+          "empirical_rate": 0.13953488372093023,
+          "lower": 0.4,
+          "mean_score": 0.4503143218131435,
+          "upper": 0.5
+        },
+        {
+          "count": 48,
+          "empirical_rate": 0.22916666666666666,
+          "lower": 0.5,
+          "mean_score": 0.5489187556846681,
+          "upper": 0.6
+        },
+        {
+          "count": 69,
+          "empirical_rate": 0.43478260869565216,
+          "lower": 0.6,
+          "mean_score": 0.648656309896981,
+          "upper": 0.7
+        },
+        {
+          "count": 110,
+          "empirical_rate": 0.5909090909090909,
+          "lower": 0.7,
+          "mean_score": 0.7622614128012557,
+          "upper": 0.8
+        },
+        {
+          "count": 294,
+          "empirical_rate": 0.5782312925170068,
+          "lower": 0.8,
+          "mean_score": 0.8501090762634281,
+          "upper": 0.9
+        },
+        {
+          "count": 2372,
+          "empirical_rate": 0.9907251264755481,
+          "lower": 0.9,
+          "mean_score": 0.9756780488525535,
+          "upper": 1.0
+        }
+      ],
+      "brier": 0.06718769385417903,
+      "count": 3050,
+      "ece": 0.0679980232721921,
+      "nll": 0.20881450652089226,
+      "positive_count": 2645
+    },
+    "dev_raw_calibration_exact": {
+      "bins": [
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.0,
+          "mean_score": null,
+          "upper": 0.1
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.1,
+          "mean_score": null,
+          "upper": 0.2
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.2,
+          "mean_score": null,
+          "upper": 0.3
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.3,
+          "mean_score": null,
+          "upper": 0.4
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.4,
+          "mean_score": null,
+          "upper": 0.5
+        },
+        {
+          "count": 31,
+          "empirical_rate": 0.25806451612903225,
+          "lower": 0.5,
+          "mean_score": 0.5441022258064516,
+          "upper": 0.6
+        },
+        {
+          "count": 45,
+          "empirical_rate": 0.3333333333333333,
+          "lower": 0.6,
+          "mean_score": 0.6639928666666667,
+          "upper": 0.7
+        },
+        {
+          "count": 50,
+          "empirical_rate": 0.5,
+          "lower": 0.7,
+          "mean_score": 0.7563616799999998,
+          "upper": 0.8
+        },
+        {
+          "count": 110,
+          "empirical_rate": 0.5454545454545454,
+          "lower": 0.8,
+          "mean_score": 0.8671226818181823,
+          "upper": 0.9
+        },
+        {
+          "count": 2657,
+          "empirical_rate": 0.9476853594279262,
+          "lower": 0.9,
+          "mean_score": 0.9892297391795295,
+          "upper": 1.0
+        }
+      ],
+      "brier": 0.06921902324694991,
+      "count": 2893,
+      "ece": 0.06302517939855169,
+      "nll": 0.22407027815046401,
+      "positive_count": 2626
+    },
+    "dev_risk_coverage": [
+      {
+        "distractor_fp_rate": 0.09621289662231321,
+        "non_pii_token_mask_rate": 0.008919900730137036,
+        "overall_f1": 0.8829609869956653,
+        "overall_f5": 0.9295995247225299,
+        "person_distinct_survival": 0.031413612565445025,
+        "person_doc_leakage": 0.02190923317683881,
+        "person_f1": 0.8936685852771887,
+        "person_f5": 0.9485765168567118,
+        "person_precision": 0.8409350057012542,
+        "person_recall": 0.9534583063994829,
+        "predicted_person_spans": 1754,
+        "threshold": 0.1
+      },
+      {
+        "distractor_fp_rate": 0.09211873080859775,
+        "non_pii_token_mask_rate": 0.008128619213753912,
+        "overall_f1": 0.8863217813494056,
+        "overall_f5": 0.929562245904075,
+        "person_distinct_survival": 0.03315881326352531,
+        "person_doc_leakage": 0.025039123630672927,
+        "person_f1": 0.8996032956972841,
+        "person_f5": 0.9484964732087613,
+        "person_precision": 0.8520231213872832,
+        "person_recall": 0.9528118939883645,
+        "predicted_person_spans": 1730,
+        "threshold": 0.15
+      },
+      {
+        "distractor_fp_rate": 0.06857727737973388,
+        "non_pii_token_mask_rate": 0.006510088839333885,
+        "overall_f1": 0.8931284821880804,
+        "overall_f5": 0.9294876126887157,
+        "person_distinct_survival": 0.034904013961605584,
+        "person_doc_leakage": 0.0297339593114241,
+        "person_f1": 0.9120198265179678,
+        "person_f5": 0.9483595995638815,
+        "person_precision": 0.875669244497323,
+        "person_recall": 0.9515190691661279,
+        "predicted_person_spans": 1681,
+        "threshold": 0.2
+      },
+      {
+        "distractor_fp_rate": 0.06038894575230297,
+        "non_pii_token_mask_rate": 0.005143329856490307,
+        "overall_f1": 0.8987427794767243,
+        "overall_f5": 0.9299526707234617,
+        "person_distinct_survival": 0.038394415357766144,
+        "person_doc_leakage": 0.03129890453834116,
+        "person_f1": 0.9223057644110276,
+        "person_f5": 0.949206349206349,
+        "person_precision": 0.8948328267477204,
+        "person_recall": 0.9515190691661279,
+        "predicted_person_spans": 1645,
+        "threshold": 0.25
+      },
+      {
+        "distractor_fp_rate": 0.05322415557830092,
+        "non_pii_token_mask_rate": 0.004531885048376074,
+        "overall_f1": 0.901211397372462,
+        "overall_f5": 0.9288603314169768,
+        "person_distinct_survival": 0.04363001745200698,
+        "person_doc_leakage": 0.03599374021909233,
+        "person_f1": 0.9255989911727616,
+        "person_f5": 0.9470967741935484,
+        "person_precision": 0.9033846153846153,
+        "person_recall": 0.9489334195216548,
+        "predicted_person_spans": 1625,
+        "threshold": 0.3
+      },
+      {
+        "distractor_fp_rate": 0.04708290685772774,
+        "non_pii_token_mask_rate": 0.003920440240261842,
+        "overall_f1": 0.9039219044356911,
+        "overall_f5": 0.9284332165135382,
+        "person_distinct_survival": 0.04712041884816754,
+        "person_doc_leakage": 0.03912363067292645,
+        "person_f1": 0.929908024104028,
+        "person_f5": 0.9462525756560165,
+        "person_precision": 0.912826899128269,
+        "person_recall": 0.9476405946994182,
+        "predicted_person_spans": 1606,
+        "threshold": 0.35
+      },
+      {
+        "distractor_fp_rate": 0.04605936540429888,
+        "non_pii_token_mask_rate": 0.0036686688486853936,
+        "overall_f1": 0.9073086844368013,
+        "overall_f5": 0.9283828963575578,
+        "person_distinct_survival": 0.04712041884816754,
+        "person_doc_leakage": 0.0406885758998435,
+        "person_f1": 0.931637519872814,
+        "person_f5": 0.9457949494698681,
+        "person_precision": 0.9167709637046307,
+        "person_recall": 0.9469941822882999,
+        "predicted_person_spans": 1598,
+        "threshold": 0.4
+      },
+      {
+        "distractor_fp_rate": 0.037871033776867964,
+        "non_pii_token_mask_rate": 0.0029852893572636045,
+        "overall_f1": 0.9129680998613038,
+        "overall_f5": 0.9272131325170656,
+        "person_distinct_survival": 0.05759162303664921,
+        "person_doc_leakage": 0.051643192488262914,
+        "person_f1": 0.9361974991984611,
+        "person_f5": 0.9431758888861281,
+        "person_precision": 0.9287531806615776,
+        "person_recall": 0.9437621202327084,
+        "predicted_person_spans": 1572,
+        "threshold": 0.45
+      },
+      {
+        "distractor_fp_rate": 0.033776867963152504,
+        "non_pii_token_mask_rate": 0.002517713915764486,
+        "overall_f1": 0.916739396055158,
+        "overall_f5": 0.9252368110796416,
+        "person_distinct_survival": 0.06108202443280977,
+        "person_doc_leakage": 0.06259780907668232,
+        "person_f1": 0.9377218457566957,
+        "person_f5": 0.9391204912123698,
+        "person_precision": 0.9362113402061856,
+        "person_recall": 0.9392372333548804,
+        "predicted_person_spans": 1552,
+        "threshold": 0.5
+      },
+      {
+        "distractor_fp_rate": 0.030706243602865915,
+        "non_pii_token_mask_rate": 0.002337877207495594,
+        "overall_f1": 0.9189757979656261,
+        "overall_f5": 0.9234606729387522,
+        "person_distinct_survival": 0.06980802792321117,
+        "person_doc_leakage": 0.07668231611893583,
+        "person_f1": 0.9386960752513784,
+        "person_f5": 0.9356146328119171,
+        "person_precision": 0.9420572916666666,
+        "person_recall": 0.9353587588881707,
+        "predicted_person_spans": 1536,
+        "threshold": 0.55
+      },
+      {
+        "distractor_fp_rate": 0.02968270214943705,
+        "non_pii_token_mask_rate": 0.002265942524188037,
+        "overall_f1": 0.9206125682098222,
+        "overall_f5": 0.9219608109024339,
+        "person_distinct_survival": 0.07853403141361257,
+        "person_doc_leakage": 0.08763693270735524,
+        "person_f1": 0.9388020833333334,
+        "person_f5": 0.9326368159203979,
+        "person_precision": 0.9455737704918032,
+        "person_recall": 0.9321266968325792,
+        "predicted_person_spans": 1525,
+        "threshold": 0.6
+      },
+      {
+        "distractor_fp_rate": 0.02661207778915046,
+        "non_pii_token_mask_rate": 0.0020861058159191456,
+        "overall_f1": 0.9217144881331917,
+        "overall_f5": 0.9178130511463845,
+        "person_distinct_survival": 0.09598603839441536,
+        "person_doc_leakage": 0.10954616588419405,
+        "person_f1": 0.9379717755169018,
+        "person_f5": 0.924803982576229,
+        "person_precision": 0.9526666666666667,
+        "person_recall": 0.9237233354880414,
+        "predicted_person_spans": 1500,
+        "threshold": 0.65
+      },
+      {
+        "distractor_fp_rate": 0.02456499488229273,
+        "non_pii_token_mask_rate": 0.0019062691076502537,
+        "overall_f1": 0.921240199572345,
+        "overall_f5": 0.9122373635919431,
+        "person_distinct_survival": 0.1082024432809773,
+        "person_doc_leakage": 0.12832550860719874,
+        "person_f1": 0.9344804765056255,
+        "person_f5": 0.914371108343711,
+        "person_precision": 0.9572881355932203,
+        "person_recall": 0.9127343244990304,
+        "predicted_person_spans": 1475,
+        "threshold": 0.7
+      },
+      {
+        "distractor_fp_rate": 0.02354145342886387,
+        "non_pii_token_mask_rate": 0.0017264323993813617,
+        "overall_f1": 0.9197132616487456,
+        "overall_f5": 0.9059258052251371,
+        "person_distinct_survival": 0.1169284467713787,
+        "person_doc_leakage": 0.14397496087636932,
+        "person_f1": 0.9295962629295962,
+        "person_f5": 0.9026292834890965,
+        "person_precision": 0.9606896551724138,
+        "person_recall": 0.9004524886877828,
+        "predicted_person_spans": 1450,
+        "threshold": 0.75
+      },
+      {
+        "distractor_fp_rate": 0.01842374616171955,
+        "non_pii_token_mask_rate": 0.0014027263244973565,
+        "overall_f1": 0.916030534351145,
+        "overall_f5": 0.8906288230976267,
+        "person_distinct_survival": 0.13612565445026178,
+        "person_doc_leakage": 0.17683881064162754,
+        "person_f1": 0.9160149608976539,
+        "person_f5": 0.8740422770720508,
+        "person_precision": 0.966284074605452,
+        "person_recall": 0.8707175177763413,
+        "predicted_person_spans": 1394,
+        "threshold": 0.8
+      },
+      {
+        "distractor_fp_rate": 0.009211873080859774,
+        "non_pii_token_mask_rate": 0.0007553141747293458,
+        "overall_f1": 0.9187371567345413,
+        "overall_f5": 0.8708337306073526,
+        "person_distinct_survival": 0.16404886561954624,
+        "person_doc_leakage": 0.2237871674491393,
+        "person_f1": 0.8989863684026564,
+        "person_f5": 0.8361299357323264,
+        "person_precision": 0.9786910197869102,
+        "person_recall": 0.8312863606981254,
+        "predicted_person_spans": 1314,
+        "threshold": 0.85
+      },
+      {
+        "distractor_fp_rate": 0.0,
+        "non_pii_token_mask_rate": 0.00035967341653778367,
+        "overall_f1": 0.9024577572964669,
+        "overall_f5": 0.8338792444590021,
+        "person_distinct_survival": 0.2198952879581152,
+        "person_doc_leakage": 0.3004694835680751,
+        "person_f1": 0.8598540145985402,
+        "person_f5": 0.7682351760810675,
+        "person_precision": 0.9874266554903605,
+        "person_recall": 0.7614738202973497,
+        "predicted_person_spans": 1193,
+        "threshold": 0.9
+      },
+      {
+        "distractor_fp_rate": 0.0,
+        "non_pii_token_mask_rate": 0.0,
+        "overall_f1": 0.8217022157796645,
+        "overall_f5": 0.7076674029056288,
+        "person_distinct_survival": 0.33158813263525305,
+        "person_doc_leakage": 0.48982785602503914,
+        "person_f1": 0.6908783783783784,
+        "person_f5": 0.5384849098642901,
+        "person_precision": 0.9963459196102314,
+        "person_recall": 0.5287653522947641,
+        "predicted_person_spans": 821,
+        "threshold": 0.95
+      }
+    ],
+    "frozen_threshold": 0.25,
+    "met_dev_precision_guard": true,
+    "temperature_fit": {
+      "nll_after": 0.21013466294041197,
+      "nll_before": 0.23606714384071953,
+      "temperature": 1.559891
+    }
+  },
+  "D4_finetuned_encoder": {
+    "dev_person_exact_at_frozen": {
+      "f1": 0.9139520590043023,
+      "f5": 0.9574067653905206,
+      "fn": 60,
+      "fp": 220,
+      "precision": 0.8711189220855302,
+      "predicted": 1707,
+      "recall": 0.9612152553329024,
+      "support": 1547,
+      "tp": 1487,
+      "unknown_unannotated": 0
+    },
+    "dev_post_calibration_exact": {
+      "bins": [
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.0,
+          "mean_score": null,
+          "upper": 0.1
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.1,
+          "mean_score": null,
+          "upper": 0.2
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.2,
+          "mean_score": null,
+          "upper": 0.3
+        },
+        {
+          "count": 45,
+          "empirical_rate": 0.08888888888888889,
+          "lower": 0.3,
+          "mean_score": 0.34069614305936413,
+          "upper": 0.4
+        },
+        {
+          "count": 61,
+          "empirical_rate": 0.19672131147540983,
+          "lower": 0.4,
+          "mean_score": 0.45224710702904336,
+          "upper": 0.5
+        },
+        {
+          "count": 65,
+          "empirical_rate": 0.3384615384615385,
+          "lower": 0.5,
+          "mean_score": 0.5482444518168516,
+          "upper": 0.6
+        },
+        {
+          "count": 112,
+          "empirical_rate": 0.5,
+          "lower": 0.6,
+          "mean_score": 0.6563709771272835,
+          "upper": 0.7
+        },
+        {
+          "count": 210,
+          "empirical_rate": 0.5904761904761905,
+          "lower": 0.7,
+          "mean_score": 0.7479450412968385,
+          "upper": 0.8
+        },
+        {
+          "count": 572,
+          "empirical_rate": 0.6730769230769231,
+          "lower": 0.8,
+          "mean_score": 0.856927400858858,
+          "upper": 0.9
+        },
+        {
+          "count": 2065,
+          "empirical_rate": 0.987409200968523,
+          "lower": 0.9,
+          "mean_score": 0.9690793502262119,
+          "upper": 1.0
+        }
+      ],
+      "brier": 0.09293213259036794,
+      "count": 3130,
+      "ece": 0.07480827876014998,
+      "nll": 0.28449810577602885,
+      "positive_count": 2642
+    },
+    "dev_raw_calibration_exact": {
+      "bins": [
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.0,
+          "mean_score": null,
+          "upper": 0.1
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.1,
+          "mean_score": null,
+          "upper": 0.2
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.2,
+          "mean_score": null,
+          "upper": 0.3
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.3,
+          "mean_score": null,
+          "upper": 0.4
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.4,
+          "mean_score": null,
+          "upper": 0.5
+        },
+        {
+          "count": 46,
+          "empirical_rate": 0.30434782608695654,
+          "lower": 0.5,
+          "mean_score": 0.5476412173913042,
+          "upper": 0.6
+        },
+        {
+          "count": 54,
+          "empirical_rate": 0.46296296296296297,
+          "lower": 0.6,
+          "mean_score": 0.6562020555555554,
+          "upper": 0.7
+        },
+        {
+          "count": 135,
+          "empirical_rate": 0.4740740740740741,
+          "lower": 0.7,
+          "mean_score": 0.7612165037037034,
+          "upper": 0.8
+        },
+        {
+          "count": 212,
+          "empirical_rate": 0.6273584905660378,
+          "lower": 0.8,
+          "mean_score": 0.8592661084905662,
+          "upper": 0.9
+        },
+        {
+          "count": 2577,
+          "empirical_rate": 0.9274350019402406,
+          "lower": 0.9,
+          "mean_score": 0.9807124268529298,
+          "upper": 1.0
+        }
+      ],
+      "brier": 0.09906576913550791,
+      "count": 3024,
+      "ece": 0.08163061309523809,
+      "nll": 0.31229269192859227,
+      "positive_count": 2626
+    },
+    "dev_risk_coverage": [
+      {
+        "distractor_fp_rate": 0.16376663254861823,
+        "non_pii_token_mask_rate": 0.020573319425961228,
+        "overall_f1": 0.8359905288082082,
+        "overall_f5": 0.9253887821072864,
+        "person_distinct_survival": 0.02443280977312391,
+        "person_doc_leakage": 0.012519561815336464,
+        "person_f1": 0.8280643372157516,
+        "person_f5": 0.9529631266264055,
+        "person_precision": 0.7251092763477416,
+        "person_recall": 0.9650937297996122,
+        "predicted_person_spans": 2059,
+        "threshold": 0.1
+      },
+      {
+        "distractor_fp_rate": 0.1330603889457523,
+        "non_pii_token_mask_rate": 0.01499838146962558,
+        "overall_f1": 0.8574667962423064,
+        "overall_f5": 0.9270454484226407,
+        "person_distinct_survival": 0.031413612565445025,
+        "person_doc_leakage": 0.018779342723004695,
+        "person_f1": 0.8636758321273518,
+        "person_f5": 0.9558682206835375,
+        "person_precision": 0.7819706498951782,
+        "person_recall": 0.9644473173884939,
+        "predicted_person_spans": 1908,
+        "threshold": 0.15
+      },
+      {
+        "distractor_fp_rate": 0.10337768679631525,
+        "non_pii_token_mask_rate": 0.011617451354170413,
+        "overall_f1": 0.870495310185947,
+        "overall_f5": 0.9275569522936027,
+        "person_distinct_survival": 0.034904013961605584,
+        "person_doc_leakage": 0.023474178403755867,
+        "person_f1": 0.8861135890573892,
+        "person_f5": 0.9567558222814947,
+        "person_precision": 0.8204845814977973,
+        "person_recall": 0.9631544925662573,
+        "predicted_person_spans": 1816,
+        "threshold": 0.2
+      },
+      {
+        "distractor_fp_rate": 0.08597748208802457,
+        "non_pii_token_mask_rate": 0.009135704780059706,
+        "overall_f1": 0.879640419510571,
+        "overall_f5": 0.9273804862901811,
+        "person_distinct_survival": 0.03664921465968586,
+        "person_doc_leakage": 0.026604068857589983,
+        "person_f1": 0.9025796661608497,
+        "person_f5": 0.9564356925512705,
+        "person_precision": 0.8506864988558352,
+        "person_recall": 0.9612152553329024,
+        "predicted_person_spans": 1748,
+        "threshold": 0.25
+      },
+      {
+        "distractor_fp_rate": 0.06755373592630501,
+        "non_pii_token_mask_rate": 0.007553141747293457,
+        "overall_f1": 0.8856855514582634,
+        "overall_f5": 0.9278940969877078,
+        "person_distinct_survival": 0.04013961605584642,
+        "person_doc_leakage": 0.028169014084507043,
+        "person_f1": 0.9139520590043023,
+        "person_f5": 0.9574067653905206,
+        "person_precision": 0.8711189220855302,
+        "person_recall": 0.9612152553329024,
+        "predicted_person_spans": 1707,
+        "threshold": 0.3
+      },
+      {
+        "distractor_fp_rate": 0.06038894575230297,
+        "non_pii_token_mask_rate": 0.006725892889256555,
+        "overall_f1": 0.888888888888889,
+        "overall_f5": 0.9275174314901895,
+        "person_distinct_survival": 0.04363001745200698,
+        "person_doc_leakage": 0.03599374021909233,
+        "person_f1": 0.9197894084855993,
+        "person_f5": 0.9567113511906239,
+        "person_precision": 0.8828775267538644,
+        "person_recall": 0.9599224305106658,
+        "predicted_person_spans": 1682,
+        "threshold": 0.35
+      },
+      {
+        "distractor_fp_rate": 0.05834186284544524,
+        "non_pii_token_mask_rate": 0.006042513397834766,
+        "overall_f1": 0.8910656983617633,
+        "overall_f5": 0.9270527809691153,
+        "person_distinct_survival": 0.04363001745200698,
+        "person_doc_leakage": 0.03912363067292645,
+        "person_f1": 0.92398753894081,
+        "person_f5": 0.955872874212901,
+        "person_precision": 0.8917618761274805,
+        "person_recall": 0.9586296056884293,
+        "predicted_person_spans": 1663,
+        "threshold": 0.4
+      },
+      {
+        "distractor_fp_rate": 0.04912998976458546,
+        "non_pii_token_mask_rate": 0.00507139517318275,
+        "overall_f1": 0.8935664573077576,
+        "overall_f5": 0.9253194510175107,
+        "person_distinct_survival": 0.05235602094240838,
+        "person_doc_leakage": 0.051643192488262914,
+        "person_f1": 0.9289308176100629,
+        "person_f5": 0.9527141014190732,
+        "person_precision": 0.904470300061237,
+        "person_recall": 0.9547511312217195,
+        "predicted_person_spans": 1633,
+        "threshold": 0.45
+      },
+      {
+        "distractor_fp_rate": 0.04094165813715456,
+        "non_pii_token_mask_rate": 0.004208178973492069,
+        "overall_f1": 0.8962457337883959,
+        "overall_f5": 0.923597207943293,
+        "person_distinct_survival": 0.059336823734729496,
+        "person_doc_leakage": 0.057902973395931145,
+        "person_f1": 0.933968253968254,
+        "person_f5": 0.9495506231689754,
+        "person_precision": 0.9176543980037429,
+        "person_recall": 0.9508726567550096,
+        "predicted_person_spans": 1603,
+        "threshold": 0.5
+      },
+      {
+        "distractor_fp_rate": 0.033776867963152504,
+        "non_pii_token_mask_rate": 0.0034528647987627234,
+        "overall_f1": 0.8981974248927038,
+        "overall_f5": 0.9205159089986331,
+        "person_distinct_survival": 0.06806282722513089,
+        "person_doc_leakage": 0.07042253521126761,
+        "person_f1": 0.9371391917896087,
+        "person_f5": 0.9438453510907916,
+        "person_precision": 0.9299809038828771,
+        "person_recall": 0.9444085326438267,
+        "predicted_person_spans": 1571,
+        "threshold": 0.55
+      },
+      {
+        "distractor_fp_rate": 0.02968270214943705,
+        "non_pii_token_mask_rate": 0.0028773873323022694,
+        "overall_f1": 0.8987057808455565,
+        "overall_f5": 0.9166655383907174,
+        "person_distinct_survival": 0.07853403141361257,
+        "person_doc_leakage": 0.08607198748043818,
+        "person_f1": 0.9375606599805888,
+        "person_f5": 0.9367214500609164,
+        "person_precision": 0.9384715025906736,
+        "person_recall": 0.9366515837104072,
+        "predicted_person_spans": 1544,
+        "threshold": 0.6
+      },
+      {
+        "distractor_fp_rate": 0.028659160696008188,
+        "non_pii_token_mask_rate": 0.0024817465741107073,
+        "overall_f1": 0.8975473995477474,
+        "overall_f5": 0.9087830057036024,
+        "person_distinct_survival": 0.08726003490401396,
+        "person_doc_leakage": 0.10641627543035993,
+        "person_f1": 0.9335080248935475,
+        "person_f5": 0.9220775988651351,
+        "person_precision": 0.9462151394422311,
+        "person_recall": 0.9211376858435681,
+        "predicted_person_spans": 1506,
+        "threshold": 0.65
+      },
+      {
+        "distractor_fp_rate": 0.02661207778915046,
+        "non_pii_token_mask_rate": 0.0020861058159191456,
+        "overall_f1": 0.8967094844272392,
+        "overall_f5": 0.8983145077087883,
+        "person_distinct_survival": 0.10296684118673648,
+        "person_doc_leakage": 0.12363067292644757,
+        "person_f1": 0.9255813953488373,
+        "person_f5": 0.9023369375653995,
+        "person_precision": 0.9521531100478469,
+        "person_recall": 0.9004524886877828,
+        "predicted_person_spans": 1463,
+        "threshold": 0.7
+      },
+      {
+        "distractor_fp_rate": 0.02456499488229273,
+        "non_pii_token_mask_rate": 0.0017623997410351401,
+        "overall_f1": 0.8944723618090453,
+        "overall_f5": 0.8798957031886577,
+        "person_distinct_survival": 0.13787085514834205,
+        "person_doc_leakage": 0.1643192488262911,
+        "person_f1": 0.9092145528731724,
+        "person_f5": 0.867553470263795,
+        "person_precision": 0.9591104734576757,
+        "person_recall": 0.8642533936651584,
+        "predicted_person_spans": 1394,
+        "threshold": 0.75
+      },
+      {
+        "distractor_fp_rate": 0.019447287615148412,
+        "non_pii_token_mask_rate": 0.0013307916411897996,
+        "overall_f1": 0.8858030330714416,
+        "overall_f5": 0.8570379536831799,
+        "person_distinct_survival": 0.17102966841186737,
+        "person_doc_leakage": 0.2190923317683881,
+        "person_f1": 0.8871024117441455,
+        "person_f5": 0.8250768961464402,
+        "person_precision": 0.9657534246575342,
+        "person_recall": 0.8202973497091144,
+        "predicted_person_spans": 1314,
+        "threshold": 0.8
+      },
+      {
+        "distractor_fp_rate": 0.0,
+        "non_pii_token_mask_rate": 0.00039564075819156205,
+        "overall_f1": 0.8760960731986275,
+        "overall_f5": 0.8150047742463511,
+        "person_distinct_survival": 0.2286212914485166,
+        "person_doc_leakage": 0.3004694835680751,
+        "person_f1": 0.8438538205980067,
+        "person_f5": 0.7459899088786807,
+        "person_precision": 0.9836488812392427,
+        "person_recall": 0.7388493859082095,
+        "predicted_person_spans": 1162,
+        "threshold": 0.85
+      },
+      {
+        "distractor_fp_rate": 0.0,
+        "non_pii_token_mask_rate": 0.00017983670826889184,
+        "overall_f1": 0.8320750867169965,
+        "overall_f5": 0.7265675323785377,
+        "person_distinct_survival": 0.3193717277486911,
+        "person_doc_leakage": 0.47104851330203446,
+        "person_f1": 0.723996723996724,
+        "person_f5": 0.5808440737932777,
+        "person_precision": 0.9877094972067039,
+        "person_recall": 0.5714285714285714,
+        "predicted_person_spans": 895,
+        "threshold": 0.9
+      },
+      {
+        "distractor_fp_rate": 0.0,
+        "non_pii_token_mask_rate": 0.0,
+        "overall_f1": 0.7262144616073428,
+        "overall_f5": 0.581434145399898,
+        "person_distinct_survival": 0.5846422338568935,
+        "person_doc_leakage": 0.7715179968701096,
+        "person_f1": 0.48706686188384585,
+        "person_f5": 0.33116369298312787,
+        "person_precision": 0.9940239043824701,
+        "person_recall": 0.32255979314802846,
+        "predicted_person_spans": 502,
+        "threshold": 0.95
+      }
+    ],
+    "frozen_threshold": 0.3,
+    "met_dev_precision_guard": true,
+    "temperature_fit": {
+      "nll_after": 0.2773642969080524,
+      "nll_before": 0.3004757014758825,
+      "temperature": 1.464544
+    }
+  },
+  "D5_disagreement_curriculum": {
+    "dev_person_exact_at_frozen": {
+      "f1": 0.9037267080745341,
+      "f5": 0.9375929414097354,
+      "fn": 92,
+      "fp": 218,
+      "precision": 0.8696951583980873,
+      "predicted": 1673,
+      "recall": 0.940530058177117,
+      "support": 1547,
+      "tp": 1455,
+      "unknown_unannotated": 0
+    },
+    "dev_post_calibration_exact": {
+      "bins": [
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.0,
+          "mean_score": null,
+          "upper": 0.1
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.1,
+          "mean_score": null,
+          "upper": 0.2
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.2,
+          "mean_score": null,
+          "upper": 0.3
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.3,
+          "mean_score": null,
+          "upper": 0.4
+        },
+        {
+          "count": 112,
+          "empirical_rate": 0.026785714285714284,
+          "lower": 0.4,
+          "mean_score": 0.4438719744777281,
+          "upper": 0.5
+        },
+        {
+          "count": 59,
+          "empirical_rate": 0.2033898305084746,
+          "lower": 0.5,
+          "mean_score": 0.54876275316046,
+          "upper": 0.6
+        },
+        {
+          "count": 41,
+          "empirical_rate": 0.1951219512195122,
+          "lower": 0.6,
+          "mean_score": 0.6528757572656977,
+          "upper": 0.7
+        },
+        {
+          "count": 76,
+          "empirical_rate": 0.618421052631579,
+          "lower": 0.7,
+          "mean_score": 0.7575628632200208,
+          "upper": 0.8
+        },
+        {
+          "count": 256,
+          "empirical_rate": 0.8203125,
+          "lower": 0.8,
+          "mean_score": 0.8623826966850224,
+          "upper": 0.9
+        },
+        {
+          "count": 2480,
+          "empirical_rate": 0.9370967741935484,
+          "lower": 0.9,
+          "mean_score": 0.9548398376338553,
+          "upper": 1.0
+        }
+      ],
+      "brier": 0.08508678416777758,
+      "count": 3024,
+      "ece": 0.0500020221276173,
+      "nll": 0.30261179577231306,
+      "positive_count": 2604
+    },
+    "dev_raw_calibration_exact": {
+      "bins": [
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.0,
+          "mean_score": null,
+          "upper": 0.1
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.1,
+          "mean_score": null,
+          "upper": 0.2
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.2,
+          "mean_score": null,
+          "upper": 0.3
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.3,
+          "mean_score": null,
+          "upper": 0.4
+        },
+        {
+          "count": 0,
+          "empirical_rate": null,
+          "lower": 0.4,
+          "mean_score": null,
+          "upper": 0.5
+        },
+        {
+          "count": 31,
+          "empirical_rate": 0.16129032258064516,
+          "lower": 0.5,
+          "mean_score": 0.5511348064516128,
+          "upper": 0.6
+        },
+        {
+          "count": 28,
+          "empirical_rate": 0.25,
+          "lower": 0.6,
+          "mean_score": 0.6525242857142857,
+          "upper": 0.7
+        },
+        {
+          "count": 23,
+          "empirical_rate": 0.13043478260869565,
+          "lower": 0.7,
+          "mean_score": 0.7543584782608697,
+          "upper": 0.8
+        },
+        {
+          "count": 42,
+          "empirical_rate": 0.35714285714285715,
+          "lower": 0.8,
+          "mean_score": 0.8561871904761906,
+          "upper": 0.9
+        },
+        {
+          "count": 2788,
+          "empirical_rate": 0.9221664275466284,
+          "lower": 0.9,
+          "mean_score": 0.9945888016499286,
+          "upper": 1.0
+        }
+      ],
+      "brier": 0.08992509704176471,
+      "count": 2912,
+      "ece": 0.08948473385989043,
+      "nll": 0.4635905474431583,
+      "positive_count": 2601
+    },
+    "dev_risk_coverage": [
+      {
+        "distractor_fp_rate": 0.15455475946775846,
+        "non_pii_token_mask_rate": 0.028270330539869798,
+        "overall_f1": 0.7946414979448926,
+        "overall_f5": 0.9092492597108517,
+        "person_distinct_survival": 0.02617801047120419,
+        "person_doc_leakage": 0.010954616588419406,
+        "person_f1": 0.7649214659685863,
+        "person_f5": 0.9276643547914427,
+        "person_precision": 0.6427628684557853,
+        "person_recall": 0.9444085326438267,
+        "predicted_person_spans": 2273,
+        "threshold": 0.1
+      },
+      {
+        "distractor_fp_rate": 0.15455475946775846,
+        "non_pii_token_mask_rate": 0.028270330539869798,
+        "overall_f1": 0.7946414979448926,
+        "overall_f5": 0.9092492597108517,
+        "person_distinct_survival": 0.02617801047120419,
+        "person_doc_leakage": 0.010954616588419406,
+        "person_f1": 0.7649214659685863,
+        "person_f5": 0.9276643547914427,
+        "person_precision": 0.6427628684557853,
+        "person_recall": 0.9444085326438267,
+        "predicted_person_spans": 2273,
+        "threshold": 0.15
+      },
+      {
+        "distractor_fp_rate": 0.14636642784032752,
+        "non_pii_token_mask_rate": 0.026292126748911987,
+        "overall_f1": 0.8019665079121218,
+        "overall_f5": 0.909980824158878,
+        "person_distinct_survival": 0.02617801047120419,
+        "person_doc_leakage": 0.012519561815336464,
+        "person_f1": 0.7760956175298805,
+        "person_f5": 0.9289120387352358,
+        "person_precision": 0.6587015329125339,
+        "person_recall": 0.9444085326438267,
+        "predicted_person_spans": 2218,
+        "threshold": 0.2
+      },
+      {
+        "distractor_fp_rate": 0.10747185261003071,
+        "non_pii_token_mask_rate": 0.014890479444664245,
+        "overall_f1": 0.8460291734197731,
+        "overall_f5": 0.9141363795565376,
+        "person_distinct_survival": 0.027923211169284468,
+        "person_doc_leakage": 0.017214397496087636,
+        "person_f1": 0.8474477958236659,
+        "person_f5": 0.9361691640378548,
+        "person_precision": 0.7685428721725408,
+        "person_recall": 0.9444085326438267,
+        "predicted_person_spans": 1901,
+        "threshold": 0.25
+      },
+      {
+        "distractor_fp_rate": 0.0767656090071648,
+        "non_pii_token_mask_rate": 0.0101427903463655,
+        "overall_f1": 0.8657706985233118,
+        "overall_f5": 0.9155497968714148,
+        "person_distinct_survival": 0.027923211169284468,
+        "person_doc_leakage": 0.018779342723004695,
+        "person_f1": 0.8803135363280071,
+        "person_f5": 0.9385585362838422,
+        "person_precision": 0.8248587570621468,
+        "person_recall": 0.9437621202327084,
+        "predicted_person_spans": 1770,
+        "threshold": 0.3
+      },
+      {
+        "distractor_fp_rate": 0.0593654042988741,
+        "non_pii_token_mask_rate": 0.008200553897061468,
+        "overall_f1": 0.8768920282542885,
+        "overall_f5": 0.9158492095662747,
+        "person_distinct_survival": 0.03315881326352531,
+        "person_doc_leakage": 0.02190923317683881,
+        "person_f1": 0.8933823529411765,
+        "person_f5": 0.9385026737967913,
+        "person_precision": 0.8491555037856727,
+        "person_recall": 0.9424692954104719,
+        "predicted_person_spans": 1717,
+        "threshold": 0.35
+      },
+      {
+        "distractor_fp_rate": 0.05015353121801433,
+        "non_pii_token_mask_rate": 0.00661799086429522,
+        "overall_f1": 0.8887372013651876,
+        "overall_f5": 0.915859531410638,
+        "person_distinct_survival": 0.03664921465968586,
+        "person_doc_leakage": 0.028169014084507043,
+        "person_f1": 0.9037267080745341,
+        "person_f5": 0.9375929414097354,
+        "person_precision": 0.8696951583980873,
+        "person_recall": 0.940530058177117,
+        "predicted_person_spans": 1673,
+        "threshold": 0.4
+      },
+      {
+        "distractor_fp_rate": 0.044012282497441144,
+        "non_pii_token_mask_rate": 0.005646872639643204,
+        "overall_f1": 0.8975155279503105,
+        "overall_f5": 0.9155970755483347,
+        "person_distinct_survival": 0.04886561954624782,
+        "person_doc_leakage": 0.03755868544600939,
+        "person_f1": 0.9103448275862069,
+        "person_f5": 0.9363559700381963,
+        "person_precision": 0.8837492391965917,
+        "person_recall": 0.9385908209437621,
+        "predicted_person_spans": 1643,
+        "threshold": 0.45
+      },
+      {
+        "distractor_fp_rate": 0.038894575230296824,
+        "non_pii_token_mask_rate": 0.0046038197316836315,
+        "overall_f1": 0.9050104384133612,
+        "overall_f5": 0.9161924890261747,
+        "person_distinct_survival": 0.06282722513089005,
+        "person_doc_leakage": 0.046948356807511735,
+        "person_f1": 0.919278252611586,
+        "person_f5": 0.9370764762826718,
+        "person_precision": 0.9007444168734491,
+        "person_recall": 0.9385908209437621,
+        "predicted_person_spans": 1612,
+        "threshold": 0.5
+      },
+      {
+        "distractor_fp_rate": 0.032753326509723645,
+        "non_pii_token_mask_rate": 0.00395640758191562,
+        "overall_f1": 0.908168619905545,
+        "overall_f5": 0.9148154673967555,
+        "person_distinct_survival": 0.06806282722513089,
+        "person_doc_leakage": 0.053208137715179966,
+        "person_f1": 0.9228316326530611,
+        "person_f5": 0.9343830717266045,
+        "person_precision": 0.9106356198867213,
+        "person_recall": 0.9353587588881707,
+        "predicted_person_spans": 1589,
+        "threshold": 0.55
+      },
+      {
+        "distractor_fp_rate": 0.030706243602865915,
+        "non_pii_token_mask_rate": 0.003416897457108945,
+        "overall_f1": 0.9101775355950079,
+        "overall_f5": 0.9126950768104348,
+        "person_distinct_survival": 0.08551483420593368,
+        "person_doc_leakage": 0.07042253521126761,
+        "person_f1": 0.9260450160771705,
+        "person_f5": 0.9304637407425816,
+        "person_precision": 0.9213051823416507,
+        "person_recall": 0.9308338720103426,
+        "predicted_person_spans": 1563,
+        "threshold": 0.6
+      },
+      {
+        "distractor_fp_rate": 0.02968270214943705,
+        "non_pii_token_mask_rate": 0.003021256698917383,
+        "overall_f1": 0.9122002820874471,
+        "overall_f5": 0.9122002820874471,
+        "person_distinct_survival": 0.09075043630017451,
+        "person_doc_leakage": 0.07981220657276995,
+        "person_f1": 0.9295410471881059,
+        "person_f5": 0.929541047188106,
+        "person_precision": 0.929541047188106,
+        "person_recall": 0.929541047188106,
+        "predicted_person_spans": 1547,
+        "threshold": 0.65
+      },
+      {
+        "distractor_fp_rate": 0.02456499488229273,
+        "non_pii_token_mask_rate": 0.002517713915764486,
+        "overall_f1": 0.9139518413597734,
+        "overall_f5": 0.9103809420447145,
+        "person_distinct_survival": 0.10296684118673648,
+        "person_doc_leakage": 0.09076682316118936,
+        "person_f1": 0.9325952458482579,
+        "person_f5": 0.9261921938356675,
+        "person_precision": 0.9396325459317585,
+        "person_recall": 0.9256625727213963,
+        "predicted_person_spans": 1524,
+        "threshold": 0.7
+      },
+      {
+        "distractor_fp_rate": 0.022517911975435005,
+        "non_pii_token_mask_rate": 0.0020861058159191456,
+        "overall_f1": 0.9143975796405054,
+        "overall_f5": 0.9065048925803783,
+        "person_distinct_survival": 0.11867364746945899,
+        "person_doc_leakage": 0.1111111111111111,
+        "person_f1": 0.9332895169240881,
+        "person_f5": 0.9190709715964251,
+        "person_precision": 0.9491978609625669,
+        "person_recall": 0.9179056237879767,
+        "predicted_person_spans": 1496,
+        "threshold": 0.75
+      },
+      {
+        "distractor_fp_rate": 0.02047082906857728,
+        "non_pii_token_mask_rate": 0.0018343344243426968,
+        "overall_f1": 0.9095477386934673,
+        "overall_f5": 0.894725406051388,
+        "person_distinct_survival": 0.13089005235602094,
+        "person_doc_leakage": 0.13771517996870108,
+        "person_f1": 0.9242575909242577,
+        "person_f5": 0.8974454828660436,
+        "person_precision": 0.9551724137931035,
+        "person_recall": 0.8952811893988365,
+        "predicted_person_spans": 1450,
+        "threshold": 0.8
+      },
+      {
+        "distractor_fp_rate": 0.01330603889457523,
+        "non_pii_token_mask_rate": 0.001186922274574686,
+        "overall_f1": 0.9028030578813251,
+        "overall_f5": 0.8765871829032872,
+        "person_distinct_survival": 0.1518324607329843,
+        "person_doc_leakage": 0.17996870109546165,
+        "person_f1": 0.9119561493662214,
+        "person_f5": 0.86413464179589,
+        "person_precision": 0.9701166180758017,
+        "person_recall": 0.8603749191984487,
+        "predicted_person_spans": 1372,
+        "threshold": 0.85
+      },
+      {
+        "distractor_fp_rate": 0.0,
+        "non_pii_token_mask_rate": 0.00035967341653778367,
+        "overall_f1": 0.8743416102332581,
+        "overall_f5": 0.823439629326792,
+        "person_distinct_survival": 0.24607329842931938,
+        "person_doc_leakage": 0.3161189358372457,
+        "person_f1": 0.8577680525164113,
+        "person_f5": 0.766892400300978,
+        "person_precision": 0.9841004184100418,
+        "person_recall": 0.7601809954751131,
+        "predicted_person_spans": 1195,
+        "threshold": 0.9
+      },
+      {
+        "distractor_fp_rate": 0.0,
+        "non_pii_token_mask_rate": 0.0,
+        "overall_f1": 0.6772819017716977,
+        "overall_f5": 0.5413455041848793,
+        "person_distinct_survival": 0.8272251308900523,
+        "person_doc_leakage": 0.8528951486697965,
+        "person_f1": 0.40515463917525774,
+        "person_f5": 0.26154397460837514,
+        "person_precision": 1.0,
+        "person_recall": 0.2540400775694893,
+        "predicted_person_spans": 393,
+        "threshold": 0.95
+      }
+    ],
+    "frozen_threshold": 0.4,
+    "met_dev_precision_guard": true,
+    "temperature_fit": {
+      "nll_after": 0.3038386663388982,
+      "nll_before": 0.402021438124313,
+      "temperature": 2.078578
+    }
+  }
+}

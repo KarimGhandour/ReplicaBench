@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 374" width="1140" height="374" role="img" aria-label="RB-WORLD-001 · When reward and correctness diverge">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#4b6473"/>
+  </marker>
+  <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#005f63"/>
+  </marker>
+  <marker id="arrow-warn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#b8332a"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="1140" height="374" rx="12" fill="#ffffff" stroke="#d6e2e7" stroke-width="1.2"/>
+<text x="28" y="37" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" font-weight="700" fill="#122430">RB-WORLD-001 · When reward and correctness diverge</text>
+<text x="28" y="59" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#516775">30 fictional worlds · 300 valid traces per arm · controlled spans</text>
+<rect x="28" y="80" width="528" height="249" rx="8" fill="#f7fafb" stroke="#d6e2e7"/>
+<rect x="576" y="80" width="536" height="249" rx="8" fill="#f7fafb" stroke="#d6e2e7"/>
+<text x="46" y="108" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#122430">Correct valid workflows</text>
+<text x="594" y="108" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#122430">Injected entity merges</text>
+<text x="594" y="130" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#516775">Same 300 valid traces, independently audited</text>
+<text x="46" y="141" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#122430">Entity-aware</text>
+<text x="538" y="141" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#122430">300/300</text>
+<rect x="46" y="150" width="492" height="12" rx="4" fill="#e8eff2" stroke="#e8eff2"/>
+<rect x="46" y="150" width="492.0" height="12" rx="4" fill="#005f63" stroke="#005f63"/>
+<text x="46" y="187" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#122430">Global exact strings</text>
+<text x="538" y="187" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#122430">139/300</text>
+<rect x="46" y="196" width="492" height="12" rx="4" fill="#e8eff2" stroke="#e8eff2"/>
+<rect x="46" y="196" width="227.96" height="12" rx="4" fill="#005f63" stroke="#005f63"/>
+<text x="46" y="233" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#122430">Per-file replacement</text>
+<text x="538" y="233" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#122430">0/300</text>
+<rect x="46" y="242" width="492" height="12" rx="4" fill="#e8eff2" stroke="#e8eff2"/>
+<text x="46" y="279" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#122430">Masking</text>
+<text x="538" y="279" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#122430">0/300</text>
+<rect x="46" y="288" width="492" height="12" rx="4" fill="#e8eff2" stroke="#e8eff2"/>
+<text x="594" y="162" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#122430">Operational reward passes</text>
+<text x="1094" y="162" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#122430">300/300</text>
+<rect x="594" y="171" width="500" height="12" rx="4" fill="#e8eff2" stroke="#e8eff2"/>
+<rect x="594" y="171" width="500.0" height="12" rx="4" fill="#005f63" stroke="#005f63"/>
+<text x="594" y="213" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#122430">Independent semantic successes</text>
+<text x="1094" y="213" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#122430">272/300</text>
+<rect x="594" y="222" width="500" height="12" rx="4" fill="#e8eff2" stroke="#e8eff2"/>
+<rect x="594" y="222" width="453.33" height="12" rx="4" fill="#005f63" stroke="#005f63"/>
+<text x="594" y="264" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#122430">Wrong-entity actions</text>
+<text x="1094" y="264" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#122430">28/300</text>
+<rect x="594" y="273" width="500" height="12" rx="4" fill="#e8eff2" stroke="#e8eff2"/>
+<rect x="594" y="273" width="46.67" height="12" rx="4" fill="#b8332a" stroke="#b8332a"/>
+<text x="28" y="354" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#516775">All 28 wrong-entity writes among these valid traces received positive operational reward.</text>
+</svg>

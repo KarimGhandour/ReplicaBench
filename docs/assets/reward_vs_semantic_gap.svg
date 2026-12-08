@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 400" width="1140" height="400" role="img" aria-label="Operational reward parity vs independent semantic correctness">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#4b6473"/>
+  </marker>
+  <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#005f63"/>
+  </marker>
+  <marker id="arrow-warn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#b8332a"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="1140" height="400" rx="12" fill="#ffffff" stroke="#d6e2e7" stroke-width="1.2"/>
+<text x="28" y="34" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="750" fill="#122430">Why Operational Reward Parity Alone Is Insufficient: Silent Semantic False Passes</text>
+<text x="28" y="53" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.3" fill="#516775">False entity merges rebind replica contracts to wrong CRM contacts; the operational grader rewards the wrong-entity write (crimson gap).</text>
+<rect x="28" y="72" width="524" height="288" rx="8" fill="#f7fafb" stroke="#d6e2e7"/><text x="44" y="95" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" font-weight="750" fill="#122430">A. 85% Calibration Coverage Target (cov_85)</text><text x="44" y="111" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.1" fill="#516775">Valid traces (N=288): Operational Grader Pass Rate vs. Independent Semantic Success</text>
+<line x1="190.0" y1="126" x2="190.0" y2="328" stroke="#e8eff2"/>
+<text x="190.0" y="344" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.8" fill="#516775">0%</text>
+<line x1="248.0" y1="126" x2="248.0" y2="328" stroke="#e8eff2"/>
+<text x="248.0" y="344" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.8" fill="#516775">25%</text>
+<line x1="306.0" y1="126" x2="306.0" y2="328" stroke="#e8eff2"/>
+<text x="306.0" y="344" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.8" fill="#516775">50%</text>
+<line x1="364.0" y1="126" x2="364.0" y2="328" stroke="#e8eff2"/>
+<text x="364.0" y="344" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.8" fill="#516775">75%</text>
+<line x1="422.0" y1="126" x2="422.0" y2="328" stroke="#e8eff2"/>
+<text x="422.0" y="344" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.8" fill="#516775">100%</text>
+<text x="181" y="146" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="650" fill="#122430">L5 Relational Neural</text>
+<rect x="190" y="132" width="186.1" height="11" rx="2" fill="#9fb8c4"/>
+<rect x="190" y="145" width="186.1" height="11" rx="2" fill="#005f63"/>
+<text x="430" y="142" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#1b7a5a">+0.0 pp gap</text><text x="430" y="154" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.4" fill="#516775">0/288 silent FP</text>
+<text x="181" y="180" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="650" fill="#122430">L2+Rel LogReg (32)</text>
+<rect x="190" y="166" width="159.5" height="11" rx="2" fill="#9fb8c4"/>
+<rect x="190" y="179" width="159.5" height="11" rx="2" fill="#5b4b9c"/>
+<text x="430" y="176" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#1b7a5a">+0.0 pp gap</text><text x="430" y="188" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.4" fill="#516775">0/288 silent FP</text>
+<text x="181" y="214" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="650" fill="#122430">L4 PyTorch MLP (22)</text>
+<rect x="190" y="200" width="162.7" height="11" rx="2" fill="#9fb8c4"/>
+<rect x="190" y="213" width="162.7" height="11" rx="2" fill="#c44536"/>
+<text x="430" y="210" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#1b7a5a">+0.0 pp gap</text><text x="430" y="222" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.4" fill="#516775">0/288 silent FP</text>
+<text x="181" y="248" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="650" fill="#122430">L2 LogReg (Lexical)</text>
+<rect x="190" y="234" width="149.0" height="11" rx="2" fill="#9fb8c4"/>
+<rect x="190" y="247" width="149.0" height="11" rx="2" fill="#2b6cb0"/>
+<text x="430" y="244" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#1b7a5a">+0.0 pp gap</text><text x="430" y="256" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.4" fill="#516775">0/288 silent FP</text>
+<text x="181" y="282" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="650" fill="#122430">L3 Splink 4 (EM)</text>
+<rect x="190" y="268" width="167.6" height="11" rx="2" fill="#9fb8c4"/>
+<rect x="339.8" y="268" width="17.7" height="11" rx="2" fill="#b8332a" opacity="0.9"/>
+<rect x="190" y="281" width="149.8" height="11" rx="2" fill="#1f8a70"/>
+<text x="430" y="278" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#b8332a">+7.6 pp gap</text><text x="430" y="290" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.4" fill="#516775">22/288 silent FP</text>
+<text x="181" y="316" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="650" fill="#122430">L1 Heuristic (V1-style)</text>
+<rect x="190" y="302" width="178.0" height="11" rx="2" fill="#9fb8c4"/>
+<rect x="329.4" y="302" width="38.7" height="11" rx="2" fill="#b8332a" opacity="0.9"/>
+<rect x="190" y="315" width="139.4" height="11" rx="2" fill="#b7681c"/>
+<text x="430" y="312" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#b8332a">+16.7 pp gap</text><text x="430" y="324" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.4" fill="#516775">48/288 silent FP</text>
+<rect x="588" y="72" width="524" height="288" rx="8" fill="#f7fafb" stroke="#d6e2e7"/><text x="604" y="95" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" font-weight="750" fill="#122430">B. Unabstained Diagnostic (Forced Top-1 Assignment)</text><text x="604" y="111" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.1" fill="#516775">Valid traces (N=288): Operational Grader Pass Rate vs. Independent Semantic Success</text>
+<line x1="750.0" y1="126" x2="750.0" y2="328" stroke="#e8eff2"/>
+<text x="750.0" y="344" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.8" fill="#516775">0%</text>
+<line x1="808.0" y1="126" x2="808.0" y2="328" stroke="#e8eff2"/>
+<text x="808.0" y="344" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.8" fill="#516775">25%</text>
+<line x1="866.0" y1="126" x2="866.0" y2="328" stroke="#e8eff2"/>
+<text x="866.0" y="344" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.8" fill="#516775">50%</text>
+<line x1="924.0" y1="126" x2="924.0" y2="328" stroke="#e8eff2"/>
+<text x="924.0" y="344" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.8" fill="#516775">75%</text>
+<line x1="982.0" y1="126" x2="982.0" y2="328" stroke="#e8eff2"/>
+<text x="982.0" y="344" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.8" fill="#516775">100%</text>
+<text x="741" y="146" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="650" fill="#122430">L5 Relational Neural</text>
+<rect x="750" y="132" width="212.7" height="11" rx="2" fill="#9fb8c4"/>
+<rect x="953.0" y="132" width="9.7" height="11" rx="2" fill="#b8332a" opacity="0.9"/>
+<rect x="750" y="145" width="203.0" height="11" rx="2" fill="#005f63"/>
+<text x="990" y="142" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#b8332a">+4.2 pp gap</text><text x="990" y="154" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.4" fill="#516775">12/288 silent FP</text>
+<text x="741" y="180" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="650" fill="#122430">L2+Rel LogReg (32)</text>
+<rect x="750" y="166" width="212.7" height="11" rx="2" fill="#9fb8c4"/>
+<rect x="951.4" y="166" width="11.3" height="11" rx="2" fill="#b8332a" opacity="0.9"/>
+<rect x="750" y="179" width="201.4" height="11" rx="2" fill="#5b4b9c"/>
+<text x="990" y="176" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#b8332a">+4.9 pp gap</text><text x="990" y="188" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.4" fill="#516775">14/288 silent FP</text>
+<text x="741" y="214" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="650" fill="#122430">L4 PyTorch MLP (22)</text>
+<rect x="750" y="200" width="212.7" height="11" rx="2" fill="#9fb8c4"/>
+<rect x="945.8" y="200" width="16.9" height="11" rx="2" fill="#b8332a" opacity="0.9"/>
+<rect x="750" y="213" width="195.8" height="11" rx="2" fill="#c44536"/>
+<text x="990" y="210" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#b8332a">+7.3 pp gap</text><text x="990" y="222" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.4" fill="#516775">21/288 silent FP</text>
+<text x="741" y="248" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="650" fill="#122430">L2 LogReg (Lexical)</text>
+<rect x="750" y="234" width="212.7" height="11" rx="2" fill="#9fb8c4"/>
+<rect x="945.8" y="234" width="16.9" height="11" rx="2" fill="#b8332a" opacity="0.9"/>
+<rect x="750" y="247" width="195.8" height="11" rx="2" fill="#2b6cb0"/>
+<text x="990" y="244" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#b8332a">+7.3 pp gap</text><text x="990" y="256" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.4" fill="#516775">21/288 silent FP</text>
+<text x="741" y="282" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="650" fill="#122430">L3 Splink 4 (EM)</text>
+<rect x="750" y="268" width="212.7" height="11" rx="2" fill="#9fb8c4"/>
+<rect x="932.1" y="268" width="30.6" height="11" rx="2" fill="#b8332a" opacity="0.9"/>
+<rect x="750" y="281" width="182.1" height="11" rx="2" fill="#1f8a70"/>
+<text x="990" y="278" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#b8332a">+13.2 pp gap</text><text x="990" y="290" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.4" fill="#516775">38/288 silent FP</text>
+<text x="741" y="316" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="650" fill="#122430">L1 Heuristic (V1-style)</text>
+<rect x="750" y="302" width="212.7" height="11" rx="2" fill="#9fb8c4"/>
+<rect x="915.9" y="302" width="46.7" height="11" rx="2" fill="#b8332a" opacity="0.9"/>
+<rect x="750" y="315" width="165.9" height="11" rx="2" fill="#b7681c"/>
+<text x="990" y="312" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#b8332a">+20.1 pp gap</text><text x="990" y="324" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.4" fill="#516775">58/288 silent FP</text>
+<rect x="28" y="373" width="12" height="10" rx="2" fill="#9fb8c4"/><text x="45" y="382" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.3" fill="#122430">Operational grader pass rate (agreed)</text><rect x="292" y="373" width="12" height="10" rx="2" fill="#b8332a"/><text x="309" y="382" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.3" fill="#b8332a" font-weight="650">Silent semantic false-pass gap (wrong entity rewarded)</text><rect x="688" y="373" width="12" height="10" rx="2" fill="#005f63"/><text x="705" y="382" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.3" fill="#122430">Independent semantic success (gold target &amp; state)</text>
+</svg>

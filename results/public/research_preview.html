@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>ReplicaBench Worlds | Research preview</title>
+<style>
+:root { color-scheme: light; font-family: system-ui, sans-serif; color: #132732; background: #eff6f7; }
+body { margin: 0; }
+main { max-width: 56rem; margin: 0 auto; padding: 3rem 1.2rem; }
+header { border-top: .35rem solid #006468; padding-top: 1.5rem; }
+h1 { font-size: clamp(2.4rem, 7vw, 4.2rem); letter-spacing: -.065em; line-height: 1; margin: .5rem 0 1rem; }
+h2 { font-size: 1.6rem; letter-spacing: -.035em; margin: 0 0 1rem; }
+p { line-height: 1.6; }
+.eyebrow { text-transform: uppercase; font-size: .82rem; letter-spacing: .11em; font-weight: 750; color: #00575b; }
+.lead { font-size: 1.2rem; max-width: 45rem; }
+section, footer { margin-top: 1.3rem; padding: 1.25rem 1.5rem; background: #fff; border: 1px solid #d0e2e5; border-radius: .8rem; }
+.bar { margin: .85rem 0; }
+.bar div:first-child { display: flex; justify-content: space-between; gap: .5rem; flex-wrap: wrap; }
+.bar span, .caption { color: #425d69; font-size: .93rem; }
+.track { background: #e2eff0; border-radius: .25rem; margin-top: .3rem; overflow: hidden; }
+.track i { display: block; height: .58rem; background: #00767a; }
+a { color: #00575b; }
+code { font-size: .77rem; overflow-wrap: anywhere; }
+@media print { :root { background: white; } main { padding: 0; } section { break-inside: avoid; } }
+</style>
+<body>
+<main>
+<header>
+  <p class="eyebrow">Independent research preview</p>
+  <h1>ReplicaBench Worlds</h1>
+  <p class="lead">A de-identified enterprise simulator can reward a mutation to the wrong account.
+  ReplicaBench Worlds tests whether identity replacement preserves both workflow execution and the
+  meaning of a reward.</p>
+</header>
+
+<section aria-labelledby="integrity">
+  <p class="eyebrow">RB-WORLD-001</p>
+  <h2 id="integrity">Reward can conceal a wrong-account write</h2>
+  <p>With controlled entity merges, the operational grader still rewarded every valid trace.
+  An independent semantic audit distinguished correct actions from writes to the wrong entity.</p>
+  <div class="bar"><div><strong>Operational reward passes</strong><span>300/300 · 100.00%</span></div><div class="track" aria-hidden="true"><i style="width:100.00%"></i></div></div>
+  <div class="bar"><div><strong>Semantic successes</strong><span>272/300 · 90.67%</span></div><div class="track" aria-hidden="true"><i style="width:90.67%"></i></div></div>
+  <div class="bar"><div><strong>Wrong-entity writes</strong><span>28/300 · 9.33%</span></div><div class="track" aria-hidden="true"><i style="width:9.33%"></i></div></div>
+</section>
+
+<section aria-labelledby="resolution">
+  <p class="eyebrow">RB-WORLD-002</p>
+  <h2 id="resolution">Relational evidence recovers workflows</h2>
+  <p>Primary-seed results at the risk-guarded operating point compare semantic success among
+  resolvable tasks. The neural resolver's mean was 95.69%
+  across 3 training seeds, with a standard deviation of
+  1.05 percentage points.</p>
+  <div class="bar"><div><strong>L5 relational neural</strong><span>232/240 · 96.67%</span></div><div class="track" aria-hidden="true"><i style="width:96.67%"></i></div></div>
+  <div class="bar"><div><strong>Relational logistic regression</strong><span>230/240 · 95.83%</span></div><div class="track" aria-hidden="true"><i style="width:95.83%"></i></div></div>
+  <p>L5 safely abstained on 48/48 deliberately unresolvable
+  tasks. Its primary-seed run observed 0/288
+  wrong-entity mutations. Other seeds can make errors. Post-calibration candidate Brier scores
+  were 0.029 for L5 and
+  0.039 for relational logistic
+  regression. The strict release gate blocked 24/24
+  L5 worlds.</p>
+  <p>Under the calibration-coverage-matched regime, L5 completed
+  231/240
+  resolvable tasks at 83.7% realized test
+  record coverage. The lexical MLP completed
+  202/240
+  at 83.3%.</p>
+</section>
+
+<section aria-labelledby="detection">
+  <p class="eyebrow">RB-DETECT-002</p>
+  <h2 id="detection">Context improves fictional identifier detection</h2>
+  <p>Exact PERSON span F1 on a held-out 600-item panel from
+  two synthetic Privacy-Bench exports. Gold spans informed document chunk boundaries.
+  CPU throughput uses the same reported panel.</p>
+  <div class="bar"><div><strong>D4 fine-tuned DeBERTa</strong><span>86.13% F1 · 11.32 docs/s · threshold 0.30</span></div><div class="track" aria-hidden="true"><i style="width:86.13%"></i></div></div>
+  <div class="bar"><div><strong>GLiNER Multi-PII</strong><span>72.55% F1 · 1.16 docs/s · threshold 0.40</span></div><div class="track" aria-hidden="true"><i style="width:72.55%"></i></div></div>
+  <p>D4 left 20/188
+  known name values in the external panel.</p>
+  <p>With the V1 resolver, known fictional name survival fell from
+  794/950 to
+  0/950.
+  The same run completed 300/300 valid workflows
+  with 0/900 reward disagreements.
+  The detector and V2 resolver have not been measured together.</p>
+  <p>0/8 detector configurations cleared every prospective target.
+  D4 release eligibility in the V1 workflow check was
+  0/30 worlds.</p>
+</section>
+
+<footer>
+  <h2>Evidence and scope</h2>
+  <p>The preview contains benchmark aggregates from fictional worlds and an external synthetic
+  dataset. It establishes neither a formal privacy guarantee nor performance on real customer
+  data. ReplicaBench Worlds is an independent, AI-assisted research project with no affiliation
+  with Secludy AI.</p>
+  <p>External dataset attribution
+  <a href="https://huggingface.co/datasets/TonicAI/Privacy-Bench/tree/a558605ebae33fa8251661cbdec01f27984f3bfc">Privacy-Bench v2.5 by Tonic AI</a>,
+  <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+  The scores shown are derived benchmark measurements. No source documents are reproduced.</p>
+  <details><summary>Source manifest SHA-256 digests</summary><ul><li>RB-WORLD-001 <code>4c2a9e756c74e062b5dc1369a7d62a73f22fbc62992fd9331c059b957a63481f</code></li><li>RB-WORLD-002 <code>4b6aa43557d8cfa6b17660d670e47925882e034684890d0c754e1b0378681635</code></li><li>RB-DETECT-002 <code>1c4f9b67fb4f42c22101c597bf4726faa23dff23129e40c30312d1bed9a792b3</code></li></ul></details>
+</footer>
+</main>
+</body>
+</html>

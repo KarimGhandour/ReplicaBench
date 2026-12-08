@@ -1,0 +1,50 @@
+{
+  "artifact_class": "public_aggregate_derivatives",
+  "distinction_notice": "These files are public aggregate derivatives extracted from the private sealed research archive (commit 2965a487d097eb91e8c7611810cfe0d0e9a3cfd6). They are NOT sealed private run directories. All row-level external dataset excerpts, detector failure atlases, record-level event ledgers, and model weight checkpoints remain exclusively in the private research archive.",
+  "excluded_private_artifacts": [
+    "results/rb-detect-002/failure_examples.jsonl (external Privacy-Bench text snippets and row-level predictions)",
+    "results/rb-detect-002/privacy_failure_atlas.md (external text excerpts)",
+    "results/rb-detect-002/configuration.json (external dataset export split names)",
+    "configs/privacy_bench_manifest.json (external dataset source paths and persona overlap notes)",
+    "results/rb-world-001/{world_events.jsonl,errors.jsonl,ledger.jsonl,manifest.json,SEAL.sha256}",
+    "results/rb-world-002/{world_events.jsonl,paiec_ledger.jsonl,errors.jsonl,ledger.jsonl,checkpoints/*,manifest.json,SEAL.sha256}",
+    "results/rb-detect-002/{manifest.json,SEAL.sha256}",
+    "results/review/* and results/review-v2/* (private sealed review derivatives)"
+  ],
+  "private_sealed_evidence_digests": {
+    "RB-DETECT-002": {
+      "private_manifest_sha256": "1c4f9b67fb4f42c22101c597bf4726faa23dff23129e40c30312d1bed9a792b3",
+      "private_sealed_file_count": 8,
+      "run_id": "580ad78629264c88a178e87d739583d9"
+    },
+    "RB-WORLD-001": {
+      "private_manifest_sha256": "4c2a9e756c74e062b5dc1369a7d62a73f22fbc62992fd9331c059b957a63481f",
+      "private_sealed_file_count": 6,
+      "run_id": "823a2f10687046578580ad7836df81a8"
+    },
+    "RB-WORLD-002": {
+      "private_manifest_sha256": "4b6aa43557d8cfa6b17660d670e47925882e034684890d0c754e1b0378681635",
+      "private_sealed_file_count": 20,
+      "run_id": "9fce5d25ec0e476c9821d1f327811073"
+    }
+  },
+  "public_files_sha256": {
+    "rb-detect-002/calibration.json": "99fb9b9c10feeba06167fd0176ea19ece8d15e53462771fec4a4d81227160717",
+    "rb-detect-002/curriculum_ablation.json": "1a3868dc8137ef6ac2a478bc419997b58e6697bd79813b88afbe40398c3a1388",
+    "rb-detect-002/downstream_workflow.json": "e7a9c5a68b69ab197033c8ce526cf27014577acfd19248772bbc4365ec0d0f2c",
+    "rb-detect-002/resource_ledger.json": "e9c3632e64171240cf2e07a4adfd024ee137ad4e7f56bc1ac8f3b36618ed40e2",
+    "rb-detect-002/summary.json": "f595c1ec9a2cad10faaf8aef257a644cab020acb8e1a31dc51c7d2e45b4f65df",
+    "rb-world-001/configuration.json": "54f5b141a5a6c4c414c4a00bb5fb01bed4e00243f82e38d1e89177ebd3ef4744",
+    "rb-world-001/split_manifest.json": "857905dd44373b947c4f4ba47cc655b11a62ff26e615f35f07d9191838f31f80",
+    "rb-world-001/summary.json": "58de155d423f2802d9f7857a75c4ab5c253edf59c140c3f5e7df9aaf2782c883",
+    "rb-world-002/calibration_report.json": "dd9866488c38008924faa261a8f0e9a7731edc101dd0bbe47e9f1ecfda3f90db",
+    "rb-world-002/configuration.json": "284efa3238d12f364722347874aa154af97da0b855b1da518c507712bcfdedf3",
+    "rb-world-002/dev_gate_report.json": "106c4684f2b46f6ffc510be5476a8f4a9b0aeeeea157f81f4a754267455114c4",
+    "rb-world-002/leakage_audit.json": "c8238c5dfb3b702bc66efb786e6c1644de4ac1255ff99d016f51103514214c2c",
+    "rb-world-002/split_manifest.json": "b6a3e0dafc23339f5c976478166f7468e07bce262e7b25b0a130dd7912e29f89",
+    "rb-world-002/summary.json": "4705bb9a726e7883898c08e70516aa84a97f1a3518b33af33038a28422a9aa36",
+    "rb-world-002/training_report.json": "797925daf20c14db01ac17af96dc4a25a7884a05429a83c7f69c7ec3468a3d3b",
+    "research_preview.html": "572f2c527ab917a415d00df815352594a2a143ae999f305d877985961eb62598"
+  },
+  "source_audit_commit": "2965a487d097eb91e8c7611810cfe0d0e9a3cfd6"
+}

@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "experiment_id": "RB-DETECT-002",
+  "baseline_commit": "d6eb7c9351fa126fc988b6fc223e858694b5e68d",
+  "bootstrap_seed": 20261208,
+  "bootstrap_repetitions": 1000,
+  "contextual_worlds": {
+    "task_count": 8,
+    "profiles": ["standard", "dense", "noisy", "sparse"],
+    "splits": {
+      "train": [1009, 1013, 1019, 1021, 1031, 1033, 1039, 1049, 1051, 1061, 1063, 1069, 1087, 1091, 1093, 1097, 1103, 1109],
+      "dev": [1301, 1303, 1307, 1319, 1321, 1327],
+      "test": [1409, 1423, 1427, 1429, 1433, 1439, 1447, 1451]
+    }
+  },
+  "privacy_bench": {
+    "dataset_id": "TonicAI/Privacy-Bench",
+    "pinned_sha": "a558605ebae33fa8251661cbdec01f27984f3bfc",
+    "license": "CC-BY-4.0",
+    "splits": {
+      "train": ["isabella_chipotle", "nora_caterpillar", "renee_tyson_foods"],
+      "dev": ["megan_donovan_eli_lilly"],
+      "test": ["daniel_lincoln_financial_group", "morgan_morgan_stanley"]
+    }
+  },
+  "rb_world_001_regression_config": "configs/rb-world-001.json",
+  "prospective_promotion_criteria": {
+    "frozen_before_test_evaluation": true,
+    "contextual_test_person_exact_recall_min": 0.95,
+    "contextual_test_person_exact_precision_min": 0.90,
+    "max_non_pii_token_mask_rate": 0.015,
+    "max_distractor_fp_rate": 0.05,
+    "max_rb001_distinct_name_survival": 0.05,
+    "max_workflow_reward_disagreement": 0.0,
+    "max_calibrated_ece": 0.08
+  },
+  "training": {
+    "model_id": "microsoft/deberta-v3-xsmall",
+    "license": "MIT",
+    "seed": 42,
+    "max_length": 160,
+    "doc_stride": 40,
+    "batch_size": 8,
+    "eval_batch_size": 32,
+    "learning_rate": 8e-5,
+    "head_lr_multiplier": 5.0,
+    "weight_decay": 0.01,
+    "matched_steps_budget": 240,
+    "d5_warmup_steps": 60,
+    "d5_curriculum_steps": 180,
+    "eval_every_steps": 60,
+    "warmup_ratio": 0.10,
+    "max_grad_norm": 1.0,
+    "max_class_weight": 2.5,
+    "focal_gamma": 0.5,
+    "freeze_embeddings": true,
+    "early_stopping_patience": 4
+  },
+  "compute_policy": {
+    "gpu_budget_hours_cap": 2.0,
+    "paid_apis_allowed": false,
+    "colab_status": "AUTH_REQUIRED_UNAVAILABLE_IN_REMOTE_SANDBOX_0_GPU_HOURS_USED"
+  }
+}

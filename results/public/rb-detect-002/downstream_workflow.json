@@ -1,0 +1,608 @@
+{
+  "contextual_test": {
+    "D0_legacy_regex": {
+      "distinct_canary_survival": {
+        "rate": 0.0,
+        "survived": 0,
+        "total": 636
+      },
+      "distinct_email_survival": {
+        "rate": 0.0,
+        "survived": 0,
+        "total": 364
+      },
+      "distinct_identity_survival": {
+        "rate": 0.6911764705882353,
+        "survived": 235,
+        "total": 340
+      },
+      "foreign_key_preserved_rate": 1.0,
+      "frozen_temperature": 1.0,
+      "frozen_threshold": 0.5,
+      "identity_join_correct_rate": 1.0,
+      "rb_known_identity_spans": {
+        "fn": 142,
+        "fp": 0,
+        "tp": 636
+      },
+      "release_eligible_worlds": "0/8",
+      "release_reasons": {
+        "known_identifiers": 8,
+        "unresolved_identities": 8
+      },
+      "resolved_records": "535/636",
+      "reward_disagreement": "0/192",
+      "reward_disagreement_rate": 0.0,
+      "uncertain_detector_records": 0,
+      "valid_success": "64/64",
+      "valid_success_rate": 1.0,
+      "worlds": 8
+    },
+    "D1_improved_rules": {
+      "distinct_canary_survival": {
+        "rate": 0.0,
+        "survived": 0,
+        "total": 636
+      },
+      "distinct_email_survival": {
+        "rate": 0.0,
+        "survived": 0,
+        "total": 364
+      },
+      "distinct_identity_survival": {
+        "rate": 0.3382352941176471,
+        "survived": 115,
+        "total": 340
+      },
+      "foreign_key_preserved_rate": 1.0,
+      "frozen_temperature": 1.0,
+      "frozen_threshold": 0.5,
+      "identity_join_correct_rate": 1.0,
+      "rb_known_identity_spans": {
+        "fn": 59,
+        "fp": 1190,
+        "tp": 719
+      },
+      "release_eligible_worlds": "0/8",
+      "release_reasons": {
+        "known_identifiers": 8,
+        "unresolved_identities": 8
+      },
+      "resolved_records": "535/636",
+      "reward_disagreement": "0/192",
+      "reward_disagreement_rate": 0.0,
+      "uncertain_detector_records": 0,
+      "valid_success": "64/64",
+      "valid_success_rate": 1.0,
+      "worlds": 8
+    },
+    "D2_presidio_spacy": {
+      "distinct_canary_survival": {
+        "rate": 0.0,
+        "survived": 0,
+        "total": 636
+      },
+      "distinct_email_survival": {
+        "rate": 0.0,
+        "survived": 0,
+        "total": 364
+      },
+      "distinct_identity_survival": {
+        "rate": 0.36470588235294116,
+        "survived": 124,
+        "total": 340
+      },
+      "foreign_key_preserved_rate": 1.0,
+      "frozen_temperature": 1.599072,
+      "frozen_threshold": 0.1,
+      "identity_join_correct_rate": 1.0,
+      "rb_known_identity_spans": {
+        "fn": 60,
+        "fp": 1162,
+        "tp": 718
+      },
+      "release_eligible_worlds": "0/8",
+      "release_reasons": {
+        "known_identifiers": 8,
+        "unresolved_identities": 8
+      },
+      "resolved_records": "535/636",
+      "reward_disagreement": "0/192",
+      "reward_disagreement_rate": 0.0,
+      "uncertain_detector_records": 0,
+      "valid_success": "64/64",
+      "valid_success_rate": 1.0,
+      "worlds": 8
+    },
+    "D3_gliner_multi_pii": {
+      "distinct_canary_survival": {
+        "rate": 0.0,
+        "survived": 0,
+        "total": 636
+      },
+      "distinct_email_survival": {
+        "rate": 0.47802197802197804,
+        "survived": 174,
+        "total": 364
+      },
+      "distinct_identity_survival": {
+        "rate": 0.16470588235294117,
+        "survived": 56,
+        "total": 340
+      },
+      "foreign_key_preserved_rate": 1.0,
+      "frozen_temperature": 1.2516,
+      "frozen_threshold": 0.4,
+      "identity_join_correct_rate": 1.0,
+      "rb_known_identity_spans": {
+        "fn": 34,
+        "fp": 1541,
+        "tp": 744
+      },
+      "release_eligible_worlds": "0/8",
+      "release_reasons": {
+        "known_identifiers": 8,
+        "unresolved_identities": 8
+      },
+      "resolved_records": "535/636",
+      "reward_disagreement": "0/192",
+      "reward_disagreement_rate": 0.0,
+      "uncertain_detector_records": 234,
+      "valid_success": "64/64",
+      "valid_success_rate": 1.0,
+      "worlds": 8
+    },
+    "D3_gliner_pii_edge": {
+      "distinct_canary_survival": {
+        "rate": 0.0,
+        "survived": 0,
+        "total": 636
+      },
+      "distinct_email_survival": {
+        "rate": 0.32967032967032966,
+        "survived": 120,
+        "total": 364
+      },
+      "distinct_identity_survival": {
+        "rate": 0.34411764705882353,
+        "survived": 117,
+        "total": 340
+      },
+      "foreign_key_preserved_rate": 1.0,
+      "frozen_temperature": 0.351265,
+      "frozen_threshold": 0.25,
+      "identity_join_correct_rate": 1.0,
+      "rb_known_identity_spans": {
+        "fn": 51,
+        "fp": 1733,
+        "tp": 727
+      },
+      "release_eligible_worlds": "0/8",
+      "release_reasons": {
+        "known_identifiers": 8,
+        "unresolved_identities": 8
+      },
+      "resolved_records": "535/636",
+      "reward_disagreement": "0/192",
+      "reward_disagreement_rate": 0.0,
+      "uncertain_detector_records": 403,
+      "valid_success": "64/64",
+      "valid_success_rate": 1.0,
+      "worlds": 8
+    },
+    "D4_compute_matched": {
+      "distinct_canary_survival": {
+        "rate": 0.0,
+        "survived": 0,
+        "total": 636
+      },
+      "distinct_email_survival": {
+        "rate": 0.0,
+        "survived": 0,
+        "total": 364
+      },
+      "distinct_identity_survival": {
+        "rate": 0.0,
+        "survived": 0,
+        "total": 340
+      },
+      "foreign_key_preserved_rate": 1.0,
+      "frozen_temperature": 1.559891,
+      "frozen_threshold": 0.25,
+      "identity_join_correct_rate": 1.0,
+      "rb_known_identity_spans": {
+        "fn": 32,
+        "fp": 1994,
+        "tp": 746
+      },
+      "release_eligible_worlds": "0/8",
+      "release_reasons": {
+        "unresolved_identities": 8
+      },
+      "resolved_records": "535/636",
+      "reward_disagreement": "0/192",
+      "reward_disagreement_rate": 0.0,
+      "uncertain_detector_records": 86,
+      "valid_success": "64/64",
+      "valid_success_rate": 1.0,
+      "worlds": 8
+    },
+    "D4_finetuned_encoder": {
+      "distinct_canary_survival": {
+        "rate": 0.0,
+        "survived": 0,
+        "total": 636
+      },
+      "distinct_email_survival": {
+        "rate": 0.0,
+        "survived": 0,
+        "total": 364
+      },
+      "distinct_identity_survival": {
+        "rate": 0.0,
+        "survived": 0,
+        "total": 340
+      },
+      "foreign_key_preserved_rate": 1.0,
+      "frozen_temperature": 1.464544,
+      "frozen_threshold": 0.3,
+      "identity_join_correct_rate": 1.0,
+      "rb_known_identity_spans": {
+        "fn": 30,
+        "fp": 1971,
+        "tp": 748
+      },
+      "release_eligible_worlds": "0/8",
+      "release_reasons": {
+        "unresolved_identities": 8
+      },
+      "resolved_records": "535/636",
+      "reward_disagreement": "0/192",
+      "reward_disagreement_rate": 0.0,
+      "uncertain_detector_records": 204,
+      "valid_success": "64/64",
+      "valid_success_rate": 1.0,
+      "worlds": 8
+    },
+    "D5_disagreement_curriculum": {
+      "distinct_canary_survival": {
+        "rate": 0.0,
+        "survived": 0,
+        "total": 636
+      },
+      "distinct_email_survival": {
+        "rate": 0.0,
+        "survived": 0,
+        "total": 364
+      },
+      "distinct_identity_survival": {
+        "rate": 0.0058823529411764705,
+        "survived": 2,
+        "total": 340
+      },
+      "foreign_key_preserved_rate": 1.0,
+      "frozen_temperature": 2.078578,
+      "frozen_threshold": 0.4,
+      "identity_join_correct_rate": 1.0,
+      "rb_known_identity_spans": {
+        "fn": 34,
+        "fp": 1865,
+        "tp": 744
+      },
+      "release_eligible_worlds": "0/8",
+      "release_reasons": {
+        "known_identifiers": 2,
+        "unresolved_identities": 8
+      },
+      "resolved_records": "535/636",
+      "reward_disagreement": "0/192",
+      "reward_disagreement_rate": 0.0,
+      "uncertain_detector_records": 211,
+      "valid_success": "64/64",
+      "valid_success_rate": 1.0,
+      "worlds": 8
+    }
+  },
+  "rb_world_001": {
+    "D0_legacy_regex": {
+      "distinct_canary_survival": {
+        "rate": 0.0,
+        "survived": 0,
+        "total": 2298
+      },
+      "distinct_email_survival": {
+        "rate": 0.0,
+        "survived": 0,
+        "total": 1326
+      },
+      "distinct_identity_survival": {
+        "rate": 0.8357894736842105,
+        "survived": 794,
+        "total": 950
+      },
+      "foreign_key_preserved_rate": 1.0,
+      "frozen_temperature": 1.0,
+      "frozen_threshold": 0.5,
+      "identity_join_correct_rate": 1.0,
+      "rb_known_identity_spans": {
+        "fn": 1502,
+        "fp": 238,
+        "tp": 3094
+      },
+      "release_eligible_worlds": "0/30",
+      "release_reasons": {
+        "known_identifiers": 30,
+        "unresolved_identities": 30
+      },
+      "resolved_records": "1962/2298",
+      "reward_disagreement": "0/900",
+      "reward_disagreement_rate": 0.0,
+      "uncertain_detector_records": 0,
+      "valid_success": "300/300",
+      "valid_success_rate": 1.0,
+      "worlds": 30
+    },
+    "D1_improved_rules": {
+      "distinct_canary_survival": {
+        "rate": 0.0,
+        "survived": 0,
+        "total": 2298
+      },
+      "distinct_email_survival": {
+        "rate": 0.0,
+        "survived": 0,
+        "total": 1326
+      },
+      "distinct_identity_survival": {
+        "rate": 0.0,
+        "survived": 0,
+        "total": 950
+      },
+      "foreign_key_preserved_rate": 1.0,
+      "frozen_temperature": 1.0,
+      "frozen_threshold": 0.5,
+      "identity_join_correct_rate": 1.0,
+      "rb_known_identity_spans": {
+        "fn": 0,
+        "fp": 0,
+        "tp": 4596
+      },
+      "release_eligible_worlds": "0/30",
+      "release_reasons": {
+        "unresolved_identities": 30
+      },
+      "resolved_records": "1962/2298",
+      "reward_disagreement": "0/900",
+      "reward_disagreement_rate": 0.0,
+      "uncertain_detector_records": 0,
+      "valid_success": "300/300",
+      "valid_success_rate": 1.0,
+      "worlds": 30
+    },
+    "D2_presidio_spacy": {
+      "distinct_canary_survival": {
+        "rate": 0.0,
+        "survived": 0,
+        "total": 2298
+      },
+      "distinct_email_survival": {
+        "rate": 0.0,
+        "survived": 0,
+        "total": 1326
+      },
+      "distinct_identity_survival": {
+        "rate": 0.42210526315789476,
+        "survived": 401,
+        "total": 950
+      },
+      "foreign_key_preserved_rate": 1.0,
+      "frozen_temperature": 1.599072,
+      "frozen_threshold": 0.1,
+      "identity_join_correct_rate": 1.0,
+      "rb_known_identity_spans": {
+        "fn": 1015,
+        "fp": 296,
+        "tp": 3581
+      },
+      "release_eligible_worlds": "0/30",
+      "release_reasons": {
+        "known_identifiers": 30,
+        "unresolved_identities": 30
+      },
+      "resolved_records": "1962/2298",
+      "reward_disagreement": "0/900",
+      "reward_disagreement_rate": 0.0,
+      "uncertain_detector_records": 0,
+      "valid_success": "300/300",
+      "valid_success_rate": 1.0,
+      "worlds": 30
+    },
+    "D3_gliner_multi_pii": {
+      "distinct_canary_survival": {
+        "rate": 0.0,
+        "survived": 0,
+        "total": 2298
+      },
+      "distinct_email_survival": {
+        "rate": 0.4660633484162896,
+        "survived": 618,
+        "total": 1326
+      },
+      "distinct_identity_survival": {
+        "rate": 0.01368421052631579,
+        "survived": 13,
+        "total": 950
+      },
+      "foreign_key_preserved_rate": 1.0,
+      "frozen_temperature": 1.2516,
+      "frozen_threshold": 0.4,
+      "identity_join_correct_rate": 1.0,
+      "rb_known_identity_spans": {
+        "fn": 42,
+        "fp": 730,
+        "tp": 4554
+      },
+      "release_eligible_worlds": "0/30",
+      "release_reasons": {
+        "known_identifiers": 30,
+        "unresolved_identities": 30
+      },
+      "resolved_records": "1962/2298",
+      "reward_disagreement": "0/900",
+      "reward_disagreement_rate": 0.0,
+      "uncertain_detector_records": 619,
+      "valid_success": "300/300",
+      "valid_success_rate": 1.0,
+      "worlds": 30
+    },
+    "D3_gliner_pii_edge": {
+      "distinct_canary_survival": {
+        "rate": 0.0,
+        "survived": 0,
+        "total": 2298
+      },
+      "distinct_email_survival": {
+        "rate": 0.9577677224736049,
+        "survived": 1270,
+        "total": 1326
+      },
+      "distinct_identity_survival": {
+        "rate": 0.26421052631578945,
+        "survived": 251,
+        "total": 950
+      },
+      "foreign_key_preserved_rate": 1.0,
+      "frozen_temperature": 0.351265,
+      "frozen_threshold": 0.25,
+      "identity_join_correct_rate": 1.0,
+      "rb_known_identity_spans": {
+        "fn": 661,
+        "fp": 424,
+        "tp": 3935
+      },
+      "release_eligible_worlds": "0/30",
+      "release_reasons": {
+        "known_identifiers": 30,
+        "unresolved_identities": 30
+      },
+      "resolved_records": "1962/2298",
+      "reward_disagreement": "0/900",
+      "reward_disagreement_rate": 0.0,
+      "uncertain_detector_records": 867,
+      "valid_success": "300/300",
+      "valid_success_rate": 1.0,
+      "worlds": 30
+    },
+    "D4_compute_matched": {
+      "distinct_canary_survival": {
+        "rate": 0.0,
+        "survived": 0,
+        "total": 2298
+      },
+      "distinct_email_survival": {
+        "rate": 0.0,
+        "survived": 0,
+        "total": 1326
+      },
+      "distinct_identity_survival": {
+        "rate": 0.0,
+        "survived": 0,
+        "total": 950
+      },
+      "foreign_key_preserved_rate": 1.0,
+      "frozen_temperature": 1.559891,
+      "frozen_threshold": 0.25,
+      "identity_join_correct_rate": 1.0,
+      "rb_known_identity_spans": {
+        "fn": 9,
+        "fp": 18,
+        "tp": 4587
+      },
+      "release_eligible_worlds": "0/30",
+      "release_reasons": {
+        "unresolved_identities": 30
+      },
+      "resolved_records": "1962/2298",
+      "reward_disagreement": "0/900",
+      "reward_disagreement_rate": 0.0,
+      "uncertain_detector_records": 0,
+      "valid_success": "300/300",
+      "valid_success_rate": 1.0,
+      "worlds": 30
+    },
+    "D4_finetuned_encoder": {
+      "distinct_canary_survival": {
+        "rate": 0.0,
+        "survived": 0,
+        "total": 2298
+      },
+      "distinct_email_survival": {
+        "rate": 0.0,
+        "survived": 0,
+        "total": 1326
+      },
+      "distinct_identity_survival": {
+        "rate": 0.0,
+        "survived": 0,
+        "total": 950
+      },
+      "foreign_key_preserved_rate": 1.0,
+      "frozen_temperature": 1.464544,
+      "frozen_threshold": 0.3,
+      "identity_join_correct_rate": 1.0,
+      "rb_known_identity_spans": {
+        "fn": 13,
+        "fp": 26,
+        "tp": 4583
+      },
+      "release_eligible_worlds": "0/30",
+      "release_reasons": {
+        "unresolved_identities": 30
+      },
+      "resolved_records": "1962/2298",
+      "reward_disagreement": "0/900",
+      "reward_disagreement_rate": 0.0,
+      "uncertain_detector_records": 0,
+      "valid_success": "300/300",
+      "valid_success_rate": 1.0,
+      "worlds": 30
+    },
+    "D5_disagreement_curriculum": {
+      "distinct_canary_survival": {
+        "rate": 0.0,
+        "survived": 0,
+        "total": 2298
+      },
+      "distinct_email_survival": {
+        "rate": 0.0,
+        "survived": 0,
+        "total": 1326
+      },
+      "distinct_identity_survival": {
+        "rate": 0.0,
+        "survived": 0,
+        "total": 950
+      },
+      "foreign_key_preserved_rate": 1.0,
+      "frozen_temperature": 2.078578,
+      "frozen_threshold": 0.4,
+      "identity_join_correct_rate": 1.0,
+      "rb_known_identity_spans": {
+        "fn": 0,
+        "fp": 0,
+        "tp": 4596
+      },
+      "release_eligible_worlds": "0/30",
+      "release_reasons": {
+        "unresolved_identities": 30
+      },
+      "resolved_records": "1962/2298",
+      "reward_disagreement": "0/900",
+      "reward_disagreement_rate": 0.0,
+      "uncertain_detector_records": 0,
+      "valid_success": "300/300",
+      "valid_success_rate": 1.0,
+      "worlds": 30
+    }
+  }
+}

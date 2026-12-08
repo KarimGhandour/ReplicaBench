@@ -1,0 +1,2 @@
+# Needed for detector trainer imports in the release software tests.
+transformers==4.57.6

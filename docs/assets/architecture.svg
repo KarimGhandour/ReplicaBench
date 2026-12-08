@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 510" width="1140" height="510" role="img" aria-label="ReplicaBench Worlds research architecture">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#4b6473"/>
+  </marker>
+  <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#005f63"/>
+  </marker>
+  <marker id="arrow-warn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#b8332a"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="1140" height="510" rx="12" fill="#ffffff" stroke="#d6e2e7" stroke-width="1.2"/>
+<text x="28" y="37" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" font-weight="700" fill="#122430">ReplicaBench Worlds research architecture</text>
+<text x="28" y="59" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#516775">Three experiments with distinct inputs, interventions and evaluation boundaries.</text>
+<rect x="28" y="78" width="352" height="284" rx="8" fill="#f7fafb" stroke="#d6e2e7"/>
+<text x="44" y="103" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#005f63">RB-WORLD-001</text>
+<text x="44" y="129" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#122430">Reward integrity</text>
+<rect x="44" y="145" width="320" height="52" rx="8" fill="#ffffff" stroke="#d6e2e7"/>
+<text x="55" y="166" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#122430">Fictional enterprise worlds</text>
+<text x="55" y="184" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#516775">CRM, email, tickets and transactions</text>
+<line x1="204" y1="197" x2="204" y2="207" stroke="#005f63" stroke-width="1.5" marker-end="url(#arrow-teal)"/>
+<rect x="44" y="211" width="320" height="52" rx="8" fill="#ffffff" stroke="#d6e2e7"/>
+<text x="55" y="232" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#122430">Identity transformations</text>
+<text x="55" y="250" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#516775">Masking, local and consistent replacement</text>
+<line x1="204" y1="263" x2="204" y2="273" stroke="#005f63" stroke-width="1.5" marker-end="url(#arrow-teal)"/>
+<rect x="44" y="277" width="320" height="52" rx="8" fill="#ffffff" stroke="#d6e2e7"/>
+<text x="55" y="298" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#122430">Paired executable replay</text>
+<text x="55" y="316" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#516775">Resettable tools and isolated task state</text>
+<rect x="394" y="78" width="352" height="284" rx="8" fill="#f7fafb" stroke="#d6e2e7"/>
+<text x="410" y="103" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#005f63">RB-WORLD-002</text>
+<text x="410" y="129" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#122430">Relational entity resolution</text>
+<rect x="410" y="145" width="320" height="52" rx="8" fill="#ffffff" stroke="#d6e2e7"/>
+<text x="421" y="166" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#122430">Controlled identity spans</text>
+<text x="421" y="184" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#516775">Observable fields and candidate blocking</text>
+<line x1="570" y1="197" x2="570" y2="207" stroke="#005f63" stroke-width="1.5" marker-end="url(#arrow-teal)"/>
+<rect x="410" y="211" width="320" height="52" rx="8" fill="#ffffff" stroke="#d6e2e7"/>
+<text x="421" y="232" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#122430">Lexical and relational linkers</text>
+<text x="421" y="250" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#516775">Rules, Splink, logistic and PyTorch</text>
+<line x1="570" y1="263" x2="570" y2="273" stroke="#005f63" stroke-width="1.5" marker-end="url(#arrow-teal)"/>
+<rect x="410" y="277" width="320" height="52" rx="8" fill="#ffffff" stroke="#d6e2e7"/>
+<text x="421" y="298" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#122430">Calibrated cluster decisions</text>
+<text x="421" y="316" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#516775">Abstention and held-out workflow replay</text>
+<rect x="760" y="78" width="352" height="284" rx="8" fill="#f7fafb" stroke="#d6e2e7"/>
+<text x="776" y="103" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#005f63">RB-DETECT-002</text>
+<text x="776" y="129" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#122430">Contextual span detection</text>
+<rect x="776" y="145" width="320" height="52" rx="8" fill="#ffffff" stroke="#d6e2e7"/>
+<text x="787" y="166" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#122430">Synthetic document suites</text>
+<text x="787" y="184" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#516775">Includes held-out external Privacy-Bench</text>
+<line x1="936" y1="197" x2="936" y2="207" stroke="#005f63" stroke-width="1.5" marker-end="url(#arrow-teal)"/>
+<rect x="776" y="211" width="320" height="52" rx="8" fill="#ffffff" stroke="#d6e2e7"/>
+<text x="787" y="232" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#122430">Rules and learned detectors</text>
+<text x="787" y="250" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#516775">Exact spans, collateral masking and CPU cost</text>
+<line x1="936" y1="263" x2="936" y2="273" stroke="#005f63" stroke-width="1.5" marker-end="url(#arrow-teal)"/>
+<rect x="776" y="277" width="320" height="52" rx="8" fill="#ffffff" stroke="#d6e2e7"/>
+<text x="787" y="298" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#122430">Measured V1 adapter</text>
+<text x="787" y="316" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#516775">D0–D5 span outputs feed the fixed V1 resolver</text>
+<rect x="28" y="379" width="1084" height="91" rx="8" fill="#dff2f0" stroke="#d6e2e7"/>
+<text x="44" y="403" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#122430">Independent evaluation</text>
+<text x="44" y="427" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#122430">Workflow graders record operational reward. The evaluator checks the intended entity and resulting state against private truth.</text>
+<text x="44" y="450" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#122430">Detector evaluation measures known-identifier survival in finite scans. Each run records source, denominators and artifact hashes.</text>
+<text x="28" y="493" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#516775">V2 resolver-input audit across 96 worlds observed 0 gold IDs, 0 task IDs and 0 planted canaries in audited inputs.</text>
+</svg>

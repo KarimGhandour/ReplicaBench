@@ -1,0 +1,98 @@
+{
+  "encoder_pilot": [
+    {
+      "batch_size": 8,
+      "ctx_dev_person_exact_f1": 0.8646,
+      "ctx_dev_person_exact_precision": 0.87,
+      "ctx_dev_person_exact_recall": 0.859,
+      "freeze_embeddings": true,
+      "inference_docs_per_second": 12.7,
+      "license": "Apache-2.0",
+      "model_id": "distilbert/distilbert-base-cased",
+      "pb_dev_person_exact_f1": 0.7595,
+      "pb_dev_person_exact_precision": 0.774,
+      "pb_dev_person_exact_recall": 0.745,
+      "peak_rss_mb": 1641.0,
+      "selected": false,
+      "steps": 80,
+      "total_parameters": 65197833,
+      "train_tokens_per_second": 339.0,
+      "train_wall_seconds": 124.3,
+      "trainable_parameters_frozen_emb": 42942729
+    },
+    {
+      "batch_size": 8,
+      "ctx_dev_person_exact_f1": 0.9927,
+      "ctx_dev_person_exact_precision": 0.993,
+      "ctx_dev_person_exact_recall": 0.992,
+      "freeze_embeddings": true,
+      "inference_docs_per_second": 19.7,
+      "license": "MIT",
+      "model_id": "microsoft/deberta-v3-xsmall",
+      "pb_dev_person_exact_f1": 0.8249,
+      "pb_dev_person_exact_precision": 0.79,
+      "pb_dev_person_exact_recall": 0.863,
+      "peak_rss_mb": 2301.0,
+      "selected": true,
+      "selection_rationale": "MIT license; 21.5M trainable backbone params (half of DistilBERT); faster CPU training (106s vs 124s) and 1.55x faster CPU inference (19.7 vs 12.7 docs/s); +12.8 F1 on contextual dev (0.9927) and +6.5 F1 on unseen Privacy-Bench dev (0.8249).",
+      "steps": 80,
+      "total_parameters": 70685577,
+      "train_tokens_per_second": 342.0,
+      "train_wall_seconds": 106.1,
+      "trainable_parameters_frozen_emb": 21520137
+    }
+  ],
+  "evaluation_compute_by_detector": {
+    "D0_legacy_regex": {
+      "cpu_seconds": 0.319,
+      "wall_seconds": 0.326
+    },
+    "D1_improved_rules": {
+      "cpu_seconds": 1.052,
+      "wall_seconds": 1.061
+    },
+    "D2_presidio_spacy": {
+      "cpu_seconds": 85.914,
+      "wall_seconds": 86.574
+    },
+    "D3_gliner_multi_pii": {
+      "cpu_seconds": 2670.324,
+      "wall_seconds": 1348.355
+    },
+    "D3_gliner_pii_edge": {
+      "cpu_seconds": 1084.076,
+      "wall_seconds": 553.08
+    },
+    "D4_compute_matched": {
+      "cpu_seconds": 878.894,
+      "wall_seconds": 448.719
+    },
+    "D4_finetuned_encoder": {
+      "cpu_seconds": 866.137,
+      "wall_seconds": 439.62
+    },
+    "D5_disagreement_curriculum": {
+      "cpu_seconds": 867.17,
+      "wall_seconds": 439.859
+    }
+  },
+  "hardware": {
+    "colab_gpu_status": "BLOCKED_AUTH_REQUIRED_IN_REMOTE_SANDBOX",
+    "cpu_count": 2,
+    "dollar_spend_usd": 0.0,
+    "gpu_available": false,
+    "gpu_budget_cap_hours": 2.0,
+    "gpu_hours_used": 0.0,
+    "paid_api_calls": 0,
+    "platform": "Linux-6.18.65-x86_64-with-glibc2.39",
+    "python": "3.12.16"
+  },
+  "peak_rss_bytes": 3050070016,
+  "peak_vram_bytes": 0,
+  "training_compute": {
+    "d5_mining_rescoring_cpu_seconds": 722.569,
+    "d5_mining_rescoring_wall_seconds": 387.607,
+    "total_training_cpu_seconds": 2672.847,
+    "total_training_wall_seconds": 1370.214
+  }
+}

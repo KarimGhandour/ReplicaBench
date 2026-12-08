@@ -1,0 +1,12 @@
+# Pinned CPU dependencies for RB-WORLD-002 (Neural Entity-Resolution Tournament)
+# RB-WORLD-001 continues to require only the Python standard library.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.5.1+cpu
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.9.1
+pandas==2.3.3
+duckdb==1.5.6
+splink==4.0.17
+networkx==3.7
+ruff==0.15.7

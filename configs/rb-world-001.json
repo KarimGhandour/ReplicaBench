@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "experiment_id": "RB-WORLD-001",
+  "task_count": 10,
+  "bootstrap_seed": 641329,
+  "bootstrap_repetitions": 2000,
+  "fault_rate": 0.10,
+  "splits": {
+    "train": [17, 31, 53, 67, 79, 97, 109, 127, 149, 167, 179, 197, 211, 233, 251, 269, 283, 307],
+    "dev": [331, 353, 373, 397, 419, 439],
+    "test": [461, 487, 509, 541, 563, 587]
+  },
+  "families": {
+    "train": ["renewal", "refund", "ticket_routing"],
+    "dev": ["invoice_reconciliation"],
+    "test": ["account_merge_audit", "cross_system_escalation"]
+  },
+  "profiles": ["standard", "dense", "noisy", "sparse"],
+  "variants": ["controlled", "end_to_end", "no_fuzzy", "no_constraints", "no_abstention", "split_fault", "merge_fault"]
+}

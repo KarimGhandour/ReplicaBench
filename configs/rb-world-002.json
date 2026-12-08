@@ -1,0 +1,78 @@
+{
+  "schema_version": 2,
+  "experiment_id": "RB-WORLD-002",
+  "baseline_commit": "d6eb7c9351fa126fc988b6fc223e858694b5e68d",
+  "task_count": 12,
+  "resolvable_tasks_per_world": 10,
+  "unresolvable_tasks_per_world": 2,
+  "bootstrap_seed": 20261208,
+  "bootstrap_repetitions": 2000,
+  "training_seeds": [101, 202, 303],
+  "splits": {
+    "train": [
+      1009, 1013, 1019, 1021, 1031, 1033, 1039, 1049, 1051, 1061,
+      1063, 1069, 1087, 1091, 1093, 1097, 1103, 1109, 1117, 1123,
+      1129, 1151, 1153, 1163, 1171, 1181, 1187, 1193, 1201, 1213,
+      1217, 1223, 1229, 1231, 1237, 1249, 1259, 1277, 1279, 1283
+    ],
+    "calibration": [
+      2003, 2011, 2017, 2027, 2029, 2039, 2053, 2063,
+      2069, 2081, 2083, 2087, 2089, 2099, 2111, 2113
+    ],
+    "dev": [
+      3001, 3011, 3019, 3023, 3037, 3041, 3049, 3061,
+      3067, 3079, 3083, 3089, 3109, 3119, 3121, 3137
+    ],
+    "test": [
+      4001, 4003, 4007, 4013, 4019, 4021, 4027, 4049,
+      4051, 4057, 4073, 4079, 4091, 4093, 4099, 4111,
+      4127, 4129, 4133, 4139, 4153, 4157, 4159, 4177
+    ]
+  },
+  "families": {
+    "train": ["renewal", "refund", "ticket_routing", "access_provisioning"],
+    "calibration": ["billing_dispute"],
+    "dev": ["invoice_reconciliation"],
+    "test": ["account_merge_audit", "cross_system_escalation"]
+  },
+  "held_out_alias_mechanisms": {
+    "train": [],
+    "calibration": ["phone_extension_shift"],
+    "dev": ["hyphenated_compound_middle_initial", "phone_extension_shift"],
+    "test": [
+      "multilingual_transliteration_unseen",
+      "nickname_diminutive_unseen",
+      "corporate_domain_migration"
+    ]
+  },
+  "profiles": ["standard", "dense", "noisy", "sparse"],
+  "contenders": [
+    "L0_exact",
+    "L1_heuristic",
+    "L2_logreg",
+    "L2_logreg_rel",
+    "L3_splink",
+    "L4_mlp_lexical",
+    "L5_relational_neural",
+    "Oracle"
+  ],
+  "training": {
+    "epochs": 35,
+    "batch_size": 256,
+    "learning_rate": 0.002,
+    "weight_decay": 0.001,
+    "grad_clip_norm": 2.0,
+    "hard_negative_start_epoch": 3,
+    "hard_negative_fraction": 0.35,
+    "patience": 10,
+    "mlp_hidden_dims": [64, 32],
+    "relational_hidden_dim": 48,
+    "dropout": 0.15
+  },
+  "calibration": {
+    "method": "temperature_scaling",
+    "target_false_merge_risk": 0.02,
+    "matched_coverage_targets": [0.75, 0.85],
+    "bins": 10
+  }
+}
